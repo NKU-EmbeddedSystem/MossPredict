@@ -1,0 +1,7 @@
+{
+  "target": "IS",
+  "definition": "isomer shift corrected to 80 K",
+  "units": "mm/s",
+  "mapping": null,
+  "observed_label_preserved": true
+}

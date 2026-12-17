@@ -1,0 +1,121 @@
+{
+  "id": "OS_uma",
+  "target": "OS",
+  "dataset": {
+    "loader": "v4",
+    "mode": "all",
+    "struct_source": "uma"
+  },
+  "model_type": "adaboost",
+  "model_seed": 42,
+  "model_seed_status": "explicit_refit_seed; historical seed not recorded in result",
+  "best_params": {
+    "estimator__max_depth": 15,
+    "estimator__min_samples_leaf": 4,
+    "estimator__min_samples_split": 4,
+    "learning_rate": 0.1,
+    "n_estimators": 500
+  },
+  "reference_metrics": {
+    "fold_accuracies": [
+      0.792,
+      0.848,
+      0.864,
+      0.832,
+      0.7983870967741935
+    ],
+    "fold_f1_scores": [
+      0.7174467278945704,
+      0.7962661660408845,
+      0.8041932168550874,
+      0.7504502789951706,
+      0.7095602992154715
+    ],
+    "fold_precisions": [
+      0.7195743145743145,
+      0.8294444444444444,
+      0.8450033534540576,
+      0.7712820512820512,
+      0.7557792207792208
+    ],
+    "fold_recalls": [
+      0.7278378667808953,
+      0.7720151828847481,
+      0.8060116354234002,
+      0.7448771816418874,
+      0.6791775330821983
+    ],
+    "mean_fold_accuracy": 0.8268774193548387,
+    "mean_fold_f1": 0.7555833378002369,
+    "mean_fold_precision": 0.7842166769068177,
+    "mean_fold_recall": 0.7459838799626259
+  },
+  "paper_references": [
+    "Table 2: OS, uma"
+  ],
+  "metric_aggregation": "unweighted mean of fold metrics",
+  "input_features": {
+    "all": {
+      "extractors": [
+        "CoordinationNumberFeatureExtractor",
+        "CoordBondMinDistanceFeatureExtractor",
+        "CoordBondDeviationPctMinFeatureExtractor",
+        "CoordBondDeviationPctMaxFeatureExtractor",
+        "CoordBondDeviationPctMeanFeatureExtractor",
+        "CoordinationSphericityFeatureExtractor",
+        "CoordinationElectronegativityPaulingMin",
+        "CoordinationElectronegativityPaulingMax",
+        "CoordinationElectronegativityPaulingSum",
+        "CoordinationElectronegativityPaulingMissing",
+        "CoordinationElectronegativityAllenMin",
+        "CoordinationElectronegativityAllenMax",
+        "CoordinationElectronegativityAllenSum",
+        "CoordinationElectronegativityAllenCount",
+        "CoordinationElectronegativityGhoshStd",
+        "CoordinationElectronegativityGhoshMin",
+        "CoordinationElectronegativityGunnarssonLundqvistMean",
+        "CoordinationElectronegativityGunnarssonLundqvistMin",
+        "CoordinationElectronegativityGunnarssonLundqvistMax",
+        "CoordinationElectronegativityGunnarssonLundqvistSum",
+        "CoordinationElectronegativityGunnarssonLundqvistMissing",
+        "CoordinationElectronegativityMiedemaStd",
+        "CoordinationElectronegativityMiedemaMin",
+        "CoordinationElectronegativityRoblesBartolottiStd",
+        "CoordinationElectronegativityRoblesBartolottiSum",
+        "CoordinationElectronegativityRoblesBartolottiCount",
+        "MBParamISFeatureExtractor"
+      ],
+      "feature_names": [
+        "sigma_cn",
+        "pi_cn",
+        "total_cn",
+        "coord_bond_min_distance",
+        "coord_bond_deviation_pct_min",
+        "coord_bond_deviation_pct_max",
+        "coord_bond_deviation_pct_mean",
+        "coordination_atom_sphericity",
+        "en_pauling_min",
+        "en_pauling_max",
+        "en_pauling_sum",
+        "en_pauling_missing",
+        "en_allen_min",
+        "en_allen_max",
+        "en_allen_sum",
+        "en_allen_count",
+        "en_ghosh_std",
+        "en_ghosh_min",
+        "en_gunnarsson_lundqvist_mean",
+        "en_gunnarsson_lundqvist_min",
+        "en_gunnarsson_lundqvist_max",
+        "en_gunnarsson_lundqvist_sum",
+        "en_gunnarsson_lundqvist_missing",
+        "en_miedema_std",
+        "en_miedema_min",
+        "en_robles_bartolotti_std",
+        "en_robles_bartolotti_sum",
+        "en_robles_bartolotti_count",
+        "mbparam_IS"
+      ]
+    }
+  }
+}

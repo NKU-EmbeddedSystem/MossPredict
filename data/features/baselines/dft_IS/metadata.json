@@ -1,0 +1,7 @@
+{
+  "target": "IS",
+  "source": "dft",
+  "feature_x_definition": "original saved calibration input, unchanged",
+  "upstream_electronic_calculation": "DFT also for UMA-optimized geometry",
+  "reference_prediction": "saved out-of-fold calibration prediction"
+}

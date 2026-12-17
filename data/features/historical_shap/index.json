@@ -1,0 +1,138 @@
+[
+  {
+    "experiment": "IS_dft_without_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 623
+  },
+  {
+    "experiment": "IS_dft_with_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 623
+  },
+  {
+    "experiment": "IS_uma",
+    "subset": "all",
+    "status": "unavailable"
+  },
+  {
+    "experiment": "IS_uma_aug",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 623
+  },
+  {
+    "experiment": "QS_dft_without_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "QS_dft_with_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "QS_uma",
+    "subset": "all",
+    "status": "unavailable"
+  },
+  {
+    "experiment": "QS_uma_aug",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "OS_dft_without_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "OS_dft_with_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "OS_uma",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "OS_uma_aug",
+    "subset": "all",
+    "status": "unavailable"
+  },
+  {
+    "experiment": "SPFE_dft_without_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "SPFE_dft_with_mb",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "SPFE_uma",
+    "subset": "all",
+    "status": "bound",
+    "n_samples": 624
+  },
+  {
+    "experiment": "SPFE_uma_aug",
+    "subset": "all",
+    "status": "unavailable"
+  },
+  {
+    "experiment": "SP_dft_without_mb",
+    "subset": "odd",
+    "status": "bound",
+    "n_samples": 274
+  },
+  {
+    "experiment": "SP_dft_without_mb",
+    "subset": "even",
+    "status": "bound",
+    "n_samples": 102
+  },
+  {
+    "experiment": "SP_dft_with_mb",
+    "subset": "odd",
+    "status": "unavailable"
+  },
+  {
+    "experiment": "SP_dft_with_mb",
+    "subset": "even",
+    "status": "unavailable"
+  },
+  {
+    "experiment": "SP_uma",
+    "subset": "odd",
+    "status": "bound",
+    "n_samples": 274
+  },
+  {
+    "experiment": "SP_uma",
+    "subset": "even",
+    "status": "bound",
+    "n_samples": 102
+  },
+  {
+    "experiment": "SP_uma_aug",
+    "subset": "odd",
+    "status": "unavailable"
+  },
+  {
+    "experiment": "SP_uma_aug",
+    "subset": "even",
+    "status": "unavailable"
+  }
+]

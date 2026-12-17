@@ -1,0 +1,31 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "slope": -0.27574760267881276,
+      "intercept": 1.3897794903572158
+    },
+    {
+      "fold": 1,
+      "slope": -0.27712214639494026,
+      "intercept": 1.394955253583175
+    },
+    {
+      "fold": 2,
+      "slope": -0.27655295849469147,
+      "intercept": 1.3908616701676368
+    },
+    {
+      "fold": 3,
+      "slope": -0.27485944096223486,
+      "intercept": 1.3795408539022398
+    },
+    {
+      "fold": 4,
+      "slope": -0.2790331303520811,
+      "intercept": 1.4011863384414311
+    }
+  ],
+  "policy": "saved per-fold affine coefficients; do not substitute a new OLS fit",
+  "fit_procedure_status": "original fitting procedure is not established by saved coefficients"
+}

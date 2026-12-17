@@ -1,0 +1,34 @@
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.egg-info/
+build/
+dist/
+.local/
+
+# Complete processed inputs are versioned; staging/history archives are local.
+/data/*
+!/data/features/
+!/data/README.md
+
+# Git records directory placeholders, never local models or run outputs.
+/models/*
+!/models/.gitkeep
+/results/*
+!/results/.gitkeep
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.zip
+
+/release/
+
+# Local Chinese usage notes
+/README_CN.md

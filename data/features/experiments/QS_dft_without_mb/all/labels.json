@@ -1,0 +1,7 @@
+{
+  "target": "QS",
+  "definition": "absolute quadrupole splitting",
+  "units": "mm/s",
+  "mapping": null,
+  "observed_label_preserved": true
+}

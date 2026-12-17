@@ -1,0 +1,222 @@
+{
+  "ml_rows": [
+    {
+      "table": 1,
+      "experiment": "IS_dft_without_mb",
+      "target": "IS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.0791
+    },
+    {
+      "table": 1,
+      "experiment": "IS_dft_without_mb",
+      "target": "IS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.8683
+    },
+    {
+      "table": 1,
+      "experiment": "IS_dft_with_mb",
+      "target": "IS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.0656
+    },
+    {
+      "table": 1,
+      "experiment": "IS_dft_with_mb",
+      "target": "IS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.8938
+    },
+    {
+      "table": 2,
+      "experiment": "IS_uma",
+      "target": "IS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.0761
+    },
+    {
+      "table": 2,
+      "experiment": "IS_uma",
+      "target": "IS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.8606
+    },
+    {
+      "table": 2,
+      "experiment": "IS_uma_aug",
+      "target": "IS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.0727
+    },
+    {
+      "table": 2,
+      "experiment": "IS_uma_aug",
+      "target": "IS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.8719
+    },
+    {
+      "table": 1,
+      "experiment": "QS_dft_without_mb",
+      "target": "QS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.5093
+    },
+    {
+      "table": 1,
+      "experiment": "QS_dft_without_mb",
+      "target": "QS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.4613
+    },
+    {
+      "table": 1,
+      "experiment": "QS_dft_with_mb",
+      "target": "QS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.4298
+    },
+    {
+      "table": 1,
+      "experiment": "QS_dft_with_mb",
+      "target": "QS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.6161
+    },
+    {
+      "table": 2,
+      "experiment": "QS_uma",
+      "target": "QS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.4944
+    },
+    {
+      "table": 2,
+      "experiment": "QS_uma",
+      "target": "QS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.5077
+    },
+    {
+      "table": 2,
+      "experiment": "QS_uma_aug",
+      "target": "QS",
+      "metric": "mean_fold_mae",
+      "paper_value": 0.4648
+    },
+    {
+      "table": 2,
+      "experiment": "QS_uma_aug",
+      "target": "QS",
+      "metric": "mean_fold_r2",
+      "paper_value": 0.5165
+    },
+    {
+      "table": 1,
+      "experiment": "OS_dft_without_mb",
+      "target": "OS",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.8349
+    },
+    {
+      "table": 1,
+      "experiment": "OS_dft_with_mb",
+      "target": "OS",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.8382
+    },
+    {
+      "table": 2,
+      "experiment": "OS_uma",
+      "target": "OS",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.8269
+    },
+    {
+      "table": 2,
+      "experiment": "OS_uma_aug",
+      "target": "OS",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.8012
+    },
+    {
+      "table": 1,
+      "experiment": "SPFE_dft_without_mb",
+      "target": "SPFE",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.7708
+    },
+    {
+      "table": 1,
+      "experiment": "SPFE_dft_with_mb",
+      "target": "SPFE",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.7853
+    },
+    {
+      "table": 2,
+      "experiment": "SPFE_uma",
+      "target": "SPFE",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.7613
+    },
+    {
+      "table": 2,
+      "experiment": "SPFE_uma_aug",
+      "target": "SPFE",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.7501
+    },
+    {
+      "table": 1,
+      "experiment": "SP_dft_without_mb",
+      "target": "SP",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.9151
+    },
+    {
+      "table": 1,
+      "experiment": "SP_dft_with_mb",
+      "target": "SP",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.9151
+    },
+    {
+      "table": 2,
+      "experiment": "SP_uma",
+      "target": "SP",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.9148
+    },
+    {
+      "table": 2,
+      "experiment": "SP_uma_aug",
+      "target": "SP",
+      "metric": "mean_fold_accuracy",
+      "paper_value": 0.8943
+    }
+  ],
+  "baseline_rows": [
+    {
+      "baseline": "dft_IS",
+      "mae": 0.0954,
+      "r2": 0.8277
+    },
+    {
+      "baseline": "dft_QS",
+      "mae": 0.6095,
+      "r2": 0.2908
+    },
+    {
+      "baseline": "uma_IS",
+      "mae": 0.1102,
+      "r2": 0.7807
+    },
+    {
+      "baseline": "uma_QS",
+      "mae": 0.6817,
+      "r2": 0.1645
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moss-predict"
+version = "0.1.0"
+description = "Feature-only reproduction of molecular iron Moessbauer ML experiments"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy==2.2.6", "scipy==1.15.3", "scikit-learn==1.7.2",
+  "joblib==1.5.2", "threadpoolctl==3.6.0", "PyYAML==6.0.3",
+  "tqdm==4.70.1",
+]
+
+[project.optional-dependencies]
+analysis = ["matplotlib==3.10.3", "shap==0.48.0"]
+
+[project.scripts]
+mosspredict = "moss_predict.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["moss_predict*", "src*"]
+
+[tool.setuptools.package-data]
+moss_predict = ["configs/*.json"]

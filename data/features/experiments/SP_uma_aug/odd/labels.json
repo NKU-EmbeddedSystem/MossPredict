@@ -1,0 +1,20 @@
+{
+  "target": "SP",
+  "definition": "molecular multiplicity 2S+1",
+  "units": "dimensionless",
+  "mapping": [
+    {
+      "label": 1.0,
+      "encoded": 0
+    },
+    {
+      "label": 3.0,
+      "encoded": 1
+    },
+    {
+      "label": 5.0,
+      "encoded": 2
+    }
+  ],
+  "observed_label_preserved": true
+}

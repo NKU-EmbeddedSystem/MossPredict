@@ -1,0 +1,112 @@
+{
+  "feature_names": [
+    "sigma_cn",
+    "pi_cn",
+    "total_cn",
+    "coord_bond_max_distance",
+    "coord_bond_count",
+    "coord_bond_deviation_pct_min",
+    "coord_bond_deviation_pct_mean",
+    "coord_bond_deviation_pct_std",
+    "coordination_shell_volume",
+    "en_pauling_mean",
+    "en_pauling_std",
+    "en_pauling_sum",
+    "en_allen_std",
+    "en_allen_min",
+    "en_allen_count",
+    "en_allen_missing",
+    "en_ghosh_mean",
+    "en_ghosh_sum",
+    "en_ghosh_count",
+    "en_ghosh_missing",
+    "en_gunnarsson_lundqvist_mean",
+    "en_gunnarsson_lundqvist_max",
+    "en_gunnarsson_lundqvist_count",
+    "en_miedema_mean",
+    "en_miedema_std",
+    "en_miedema_min",
+    "en_miedema_missing",
+    "en_robles_bartolotti_std",
+    "en_robles_bartolotti_max",
+    "en_robles_bartolotti_sum",
+    "mbparam_IS",
+    "mbparam_QS",
+    "soapv2_0",
+    "soapv2_1",
+    "soapv2_2",
+    "soapv2_3",
+    "soapv2_4"
+  ],
+  "model_experiment": "SP_uma",
+  "subset": "odd",
+  "source": "UMA",
+  "label_mapping": [
+    {
+      "label": 1.0,
+      "encoded": 0
+    },
+    {
+      "label": 3.0,
+      "encoded": 1
+    },
+    {
+      "label": 5.0,
+      "encoded": 2
+    }
+  ],
+  "array_checksums": {
+    "X": {
+      "shape": [
+        28,
+        37
+      ],
+      "dtype": "<f8",
+      "sha256": "a91289e577f6782f51ff90052c7f04db6479cf8d8a3169d9a623f3e599f55aa3"
+    },
+    "y_observed": {
+      "shape": [
+        28
+      ],
+      "dtype": "<f8",
+      "sha256": "95ee312642b78fbda590e28a992802daf7ff17da2aa080af5570627fc6d934a2"
+    },
+    "y_encoded": {
+      "shape": [
+        28
+      ],
+      "dtype": "<i8",
+      "sha256": "e5ab42fee7f503ae83310bbcf42df23dd914f9b572fb4c4f634842ea335670f3"
+    },
+    "paper_id": {
+      "shape": [
+        28
+      ],
+      "dtype": "<U3",
+      "sha256": "f38e1ef6bc84d04fa377e46065cc9f3297d9d47b7770fba7e88883abaef4336c"
+    },
+    "compound_id": {
+      "shape": [
+        28
+      ],
+      "dtype": "<U2",
+      "sha256": "7c23922db4a010420c5650d3e3054764b38e22d824c28c5a98759db87b117d26"
+    },
+    "fe_idx": {
+      "shape": [
+        28
+      ],
+      "dtype": "<i8",
+      "sha256": "3f9eb58a77c0803697e0e679e8b174a3d6f76458bdb99c9df942ffa8e5eb8178"
+    },
+    "reference_fold_predictions": {
+      "shape": [
+        28,
+        5
+      ],
+      "dtype": "<i8",
+      "sha256": "2d6f05e608cfbb60c1d2b8c9b8b4c29fbd15b86c6888e784a4b7e351d75595d3"
+    }
+  },
+  "reference_scope": "current persisted models and reconstructed descriptors; not asserted identical to manuscript predictions"
+}

@@ -1,0 +1,1848 @@
+{
+  "blocks": [
+    {
+      "key": "block_000",
+      "type": "csm_c2",
+      "extractor": "CSMC2FeatureExtractor",
+      "feature_names": [
+        "csm_c2"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_001",
+      "type": "csm_c4",
+      "extractor": "CSMC4FeatureExtractor",
+      "feature_names": [
+        "csm_c4"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_002",
+      "type": "csm_c6",
+      "extractor": "CSMC6FeatureExtractor",
+      "feature_names": [
+        "csm_c6"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_003",
+      "type": "csm_ci",
+      "extractor": "CSMCiFeatureExtractor",
+      "feature_names": [
+        "csm_ci"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_004",
+      "type": "distortion_cshm_v2",
+      "extractor": "CshmFeatureExtractorV2",
+      "feature_names": [
+        "cshm_linear",
+        "cshm_bent",
+        "cshm_trigonal_planar",
+        "cshm_t_shape",
+        "cshm_trigonal_pyramidal",
+        "cshm_tetrahedral",
+        "cshm_square_planar",
+        "cshm_seesaw",
+        "cshm_trigonal_bipyramidal",
+        "cshm_square_pyramidal",
+        "cshm_pentagonal_planar",
+        "cshm_octahedral",
+        "cshm_pentagonal_pyramidal",
+        "cshm_trigonal_prismatic",
+        "cshm_pentagonal_bipyramidal",
+        "cshm_square_antiprismatic",
+        "cshm_tricapped_trigonal_prismatic"
+      ],
+      "shape": [
+        102,
+        17
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_005",
+      "type": "distortion_rmsd_v2",
+      "extractor": "RmsdFeatureExtractorV2",
+      "feature_names": [
+        "rmsd_linear",
+        "rmsd_bent",
+        "rmsd_trigonal_planar",
+        "rmsd_t_shape",
+        "rmsd_trigonal_pyramidal",
+        "rmsd_tetrahedral",
+        "rmsd_square_planar",
+        "rmsd_seesaw",
+        "rmsd_trigonal_bipyramidal",
+        "rmsd_square_pyramidal",
+        "rmsd_pentagonal_planar",
+        "rmsd_octahedral",
+        "rmsd_pentagonal_pyramidal",
+        "rmsd_trigonal_prismatic",
+        "rmsd_pentagonal_bipyramidal",
+        "rmsd_square_antiprismatic",
+        "rmsd_tricapped_trigonal_prismatic"
+      ],
+      "shape": [
+        102,
+        17
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_006",
+      "type": "coordination_cn",
+      "extractor": "CoordinationNumberFeatureExtractor",
+      "feature_names": [
+        "sigma_cn",
+        "pi_cn",
+        "total_cn"
+      ],
+      "shape": [
+        102,
+        3
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_007",
+      "type": "coordination_atoms",
+      "extractor": "CoordinationAtomFeatureExtractor",
+      "feature_names": [
+        "coord_n",
+        "coord_c",
+        "coord_o",
+        "coord_p",
+        "coord_s",
+        "coord_h",
+        "coord_si",
+        "coord_te",
+        "coord_se",
+        "coord_as",
+        "coord_b",
+        "coord_metal",
+        "coord_halogen"
+      ],
+      "shape": [
+        102,
+        13
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_008",
+      "type": "coord_bond_min_distance",
+      "extractor": "CoordBondMinDistanceFeatureExtractor",
+      "feature_names": [
+        "coord_bond_min_distance"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_009",
+      "type": "coord_bond_max_distance",
+      "extractor": "CoordBondMaxDistanceFeatureExtractor",
+      "feature_names": [
+        "coord_bond_max_distance"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_010",
+      "type": "coord_bond_mean_distance",
+      "extractor": "CoordBondMeanDistanceFeatureExtractor",
+      "feature_names": [
+        "coord_bond_mean_distance"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_011",
+      "type": "coord_bond_std_distance",
+      "extractor": "CoordBondStdDistanceFeatureExtractor",
+      "feature_names": [
+        "coord_bond_std_distance"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_012",
+      "type": "coord_bond_count",
+      "extractor": "CoordBondCountFeatureExtractor",
+      "feature_names": [
+        "coord_bond_count"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_013",
+      "type": "coord_bond_deviation_pct_min",
+      "extractor": "CoordBondDeviationPctMinFeatureExtractor",
+      "feature_names": [
+        "coord_bond_deviation_pct_min"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_014",
+      "type": "coord_bond_deviation_pct_max",
+      "extractor": "CoordBondDeviationPctMaxFeatureExtractor",
+      "feature_names": [
+        "coord_bond_deviation_pct_max"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_015",
+      "type": "coord_bond_deviation_pct_mean",
+      "extractor": "CoordBondDeviationPctMeanFeatureExtractor",
+      "feature_names": [
+        "coord_bond_deviation_pct_mean"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_016",
+      "type": "coord_bond_deviation_pct_std",
+      "extractor": "CoordBondDeviationPctStdFeatureExtractor",
+      "feature_names": [
+        "coord_bond_deviation_pct_std"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_017",
+      "type": "coordination_sphericity",
+      "extractor": "CoordinationSphericityFeatureExtractor",
+      "feature_names": [
+        "coordination_atom_sphericity"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_018",
+      "type": "coordination_shell_volume",
+      "extractor": "CoordinationShellVolumeFeatureExtractor",
+      "feature_names": [
+        "coordination_shell_volume"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_019",
+      "type": "coordination_en_pauling_mean",
+      "extractor": "CoordinationElectronegativityPaulingMean",
+      "feature_names": [
+        "en_pauling_mean"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_020",
+      "type": "coordination_en_pauling_std",
+      "extractor": "CoordinationElectronegativityPaulingStd",
+      "feature_names": [
+        "en_pauling_std"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_021",
+      "type": "coordination_en_pauling_min",
+      "extractor": "CoordinationElectronegativityPaulingMin",
+      "feature_names": [
+        "en_pauling_min"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_022",
+      "type": "coordination_en_pauling_max",
+      "extractor": "CoordinationElectronegativityPaulingMax",
+      "feature_names": [
+        "en_pauling_max"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_023",
+      "type": "coordination_en_pauling_sum",
+      "extractor": "CoordinationElectronegativityPaulingSum",
+      "feature_names": [
+        "en_pauling_sum"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_024",
+      "type": "coordination_en_pauling_count",
+      "extractor": "CoordinationElectronegativityPaulingCount",
+      "feature_names": [
+        "en_pauling_count"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_025",
+      "type": "coordination_en_pauling_missing",
+      "extractor": "CoordinationElectronegativityPaulingMissing",
+      "feature_names": [
+        "en_pauling_missing"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_026",
+      "type": "coordination_en_allen_mean",
+      "extractor": "CoordinationElectronegativityAllenMean",
+      "feature_names": [
+        "en_allen_mean"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_027",
+      "type": "coordination_en_allen_std",
+      "extractor": "CoordinationElectronegativityAllenStd",
+      "feature_names": [
+        "en_allen_std"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_028",
+      "type": "coordination_en_allen_min",
+      "extractor": "CoordinationElectronegativityAllenMin",
+      "feature_names": [
+        "en_allen_min"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_029",
+      "type": "coordination_en_allen_max",
+      "extractor": "CoordinationElectronegativityAllenMax",
+      "feature_names": [
+        "en_allen_max"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_030",
+      "type": "coordination_en_allen_sum",
+      "extractor": "CoordinationElectronegativityAllenSum",
+      "feature_names": [
+        "en_allen_sum"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_031",
+      "type": "coordination_en_allen_count",
+      "extractor": "CoordinationElectronegativityAllenCount",
+      "feature_names": [
+        "en_allen_count"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_032",
+      "type": "coordination_en_allen_missing",
+      "extractor": "CoordinationElectronegativityAllenMissing",
+      "feature_names": [
+        "en_allen_missing"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_033",
+      "type": "coordination_en_ghosh_mean",
+      "extractor": "CoordinationElectronegativityGhoshMean",
+      "feature_names": [
+        "en_ghosh_mean"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_034",
+      "type": "coordination_en_ghosh_std",
+      "extractor": "CoordinationElectronegativityGhoshStd",
+      "feature_names": [
+        "en_ghosh_std"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_035",
+      "type": "coordination_en_ghosh_min",
+      "extractor": "CoordinationElectronegativityGhoshMin",
+      "feature_names": [
+        "en_ghosh_min"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_036",
+      "type": "coordination_en_ghosh_max",
+      "extractor": "CoordinationElectronegativityGhoshMax",
+      "feature_names": [
+        "en_ghosh_max"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_037",
+      "type": "coordination_en_ghosh_sum",
+      "extractor": "CoordinationElectronegativityGhoshSum",
+      "feature_names": [
+        "en_ghosh_sum"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_038",
+      "type": "coordination_en_ghosh_count",
+      "extractor": "CoordinationElectronegativityGhoshCount",
+      "feature_names": [
+        "en_ghosh_count"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_039",
+      "type": "coordination_en_ghosh_missing",
+      "extractor": "CoordinationElectronegativityGhoshMissing",
+      "feature_names": [
+        "en_ghosh_missing"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_040",
+      "type": "coordination_en_gunnarsson_lundqvist_mean",
+      "extractor": "CoordinationElectronegativityGunnarssonLundqvistMean",
+      "feature_names": [
+        "en_gunnarsson_lundqvist_mean"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_041",
+      "type": "coordination_en_gunnarsson_lundqvist_std",
+      "extractor": "CoordinationElectronegativityGunnarssonLundqvistStd",
+      "feature_names": [
+        "en_gunnarsson_lundqvist_std"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_042",
+      "type": "coordination_en_gunnarsson_lundqvist_min",
+      "extractor": "CoordinationElectronegativityGunnarssonLundqvistMin",
+      "feature_names": [
+        "en_gunnarsson_lundqvist_min"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_043",
+      "type": "coordination_en_gunnarsson_lundqvist_max",
+      "extractor": "CoordinationElectronegativityGunnarssonLundqvistMax",
+      "feature_names": [
+        "en_gunnarsson_lundqvist_max"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_044",
+      "type": "coordination_en_gunnarsson_lundqvist_sum",
+      "extractor": "CoordinationElectronegativityGunnarssonLundqvistSum",
+      "feature_names": [
+        "en_gunnarsson_lundqvist_sum"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_045",
+      "type": "coordination_en_gunnarsson_lundqvist_count",
+      "extractor": "CoordinationElectronegativityGunnarssonLundqvistCount",
+      "feature_names": [
+        "en_gunnarsson_lundqvist_count"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_046",
+      "type": "coordination_en_gunnarsson_lundqvist_missing",
+      "extractor": "CoordinationElectronegativityGunnarssonLundqvistMissing",
+      "feature_names": [
+        "en_gunnarsson_lundqvist_missing"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_047",
+      "type": "coordination_en_miedema_mean",
+      "extractor": "CoordinationElectronegativityMiedemaMean",
+      "feature_names": [
+        "en_miedema_mean"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_048",
+      "type": "coordination_en_miedema_std",
+      "extractor": "CoordinationElectronegativityMiedemaStd",
+      "feature_names": [
+        "en_miedema_std"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_049",
+      "type": "coordination_en_miedema_min",
+      "extractor": "CoordinationElectronegativityMiedemaMin",
+      "feature_names": [
+        "en_miedema_min"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_050",
+      "type": "coordination_en_miedema_max",
+      "extractor": "CoordinationElectronegativityMiedemaMax",
+      "feature_names": [
+        "en_miedema_max"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_051",
+      "type": "coordination_en_miedema_sum",
+      "extractor": "CoordinationElectronegativityMiedemaSum",
+      "feature_names": [
+        "en_miedema_sum"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_052",
+      "type": "coordination_en_miedema_count",
+      "extractor": "CoordinationElectronegativityMiedemaCount",
+      "feature_names": [
+        "en_miedema_count"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_053",
+      "type": "coordination_en_miedema_missing",
+      "extractor": "CoordinationElectronegativityMiedemaMissing",
+      "feature_names": [
+        "en_miedema_missing"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_054",
+      "type": "coordination_en_robles_bartolotti_mean",
+      "extractor": "CoordinationElectronegativityRoblesBartolottiMean",
+      "feature_names": [
+        "en_robles_bartolotti_mean"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_055",
+      "type": "coordination_en_robles_bartolotti_std",
+      "extractor": "CoordinationElectronegativityRoblesBartolottiStd",
+      "feature_names": [
+        "en_robles_bartolotti_std"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_056",
+      "type": "coordination_en_robles_bartolotti_min",
+      "extractor": "CoordinationElectronegativityRoblesBartolottiMin",
+      "feature_names": [
+        "en_robles_bartolotti_min"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_057",
+      "type": "coordination_en_robles_bartolotti_max",
+      "extractor": "CoordinationElectronegativityRoblesBartolottiMax",
+      "feature_names": [
+        "en_robles_bartolotti_max"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_058",
+      "type": "coordination_en_robles_bartolotti_sum",
+      "extractor": "CoordinationElectronegativityRoblesBartolottiSum",
+      "feature_names": [
+        "en_robles_bartolotti_sum"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_059",
+      "type": "coordination_en_robles_bartolotti_count",
+      "extractor": "CoordinationElectronegativityRoblesBartolottiCount",
+      "feature_names": [
+        "en_robles_bartolotti_count"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_060",
+      "type": "coordination_en_robles_bartolotti_missing",
+      "extractor": "CoordinationElectronegativityRoblesBartolottiMissing",
+      "feature_names": [
+        "en_robles_bartolotti_missing"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_061",
+      "type": "mbparam_is",
+      "extractor": "MBParamISFeatureExtractor",
+      "feature_names": [
+        "mbparam_IS"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_062",
+      "type": "mbparam_qs",
+      "extractor": "MBParamQSFeatureExtractor",
+      "feature_names": [
+        "mbparam_QS"
+      ],
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "parameters": {},
+      "omitted_parameter_names": [],
+      "origin": "export_local_reuse_with_identical_sample_inputs",
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    {
+      "key": "block_063",
+      "type": "soapv2",
+      "extractor": "SOAPV2FeatureExtractor",
+      "feature_names": [
+        "soapv2_0",
+        "soapv2_1",
+        "soapv2_2",
+        "soapv2_3"
+      ],
+      "shape": [
+        102,
+        4
+      ],
+      "dtype": "<f8",
+      "parameters": {
+        "pca_variance": 0.95
+      },
+      "omitted_parameter_names": [],
+      "origin": "computed_from_existing_extractor",
+      "nan_count": 0,
+      "inf_count": 0
+    }
+  ],
+  "selected_feature_names": [
+    "cshm_linear",
+    "cshm_bent",
+    "cshm_trigonal_planar",
+    "cshm_t_shape",
+    "cshm_trigonal_pyramidal",
+    "cshm_tetrahedral",
+    "cshm_square_planar",
+    "cshm_seesaw",
+    "cshm_trigonal_bipyramidal",
+    "cshm_square_pyramidal",
+    "cshm_pentagonal_planar",
+    "cshm_octahedral",
+    "cshm_pentagonal_pyramidal",
+    "cshm_trigonal_prismatic",
+    "cshm_pentagonal_bipyramidal",
+    "cshm_square_antiprismatic",
+    "cshm_tricapped_trigonal_prismatic",
+    "rmsd_linear",
+    "rmsd_bent",
+    "rmsd_trigonal_planar",
+    "rmsd_t_shape",
+    "rmsd_trigonal_pyramidal",
+    "rmsd_tetrahedral",
+    "rmsd_square_planar",
+    "rmsd_seesaw",
+    "rmsd_trigonal_bipyramidal",
+    "rmsd_square_pyramidal",
+    "rmsd_pentagonal_planar",
+    "rmsd_octahedral",
+    "rmsd_pentagonal_pyramidal",
+    "rmsd_trigonal_prismatic",
+    "rmsd_pentagonal_bipyramidal",
+    "rmsd_square_antiprismatic",
+    "rmsd_tricapped_trigonal_prismatic",
+    "sigma_cn",
+    "pi_cn",
+    "total_cn",
+    "coord_n",
+    "coord_c",
+    "coord_o",
+    "coord_p",
+    "coord_s",
+    "coord_h",
+    "coord_si",
+    "coord_te",
+    "coord_se",
+    "coord_as",
+    "coord_b",
+    "coord_metal",
+    "coord_halogen",
+    "coord_bond_min_distance",
+    "coord_bond_max_distance",
+    "coord_bond_mean_distance",
+    "coord_bond_deviation_pct_min",
+    "coord_bond_deviation_pct_max",
+    "coordination_atom_sphericity",
+    "en_pauling_std",
+    "en_pauling_min",
+    "en_allen_mean",
+    "en_allen_std",
+    "en_allen_count",
+    "en_ghosh_std",
+    "en_ghosh_sum",
+    "en_ghosh_count",
+    "en_gunnarsson_lundqvist_std",
+    "en_miedema_max",
+    "en_miedema_sum",
+    "en_robles_bartolotti_mean",
+    "en_robles_bartolotti_max",
+    "en_robles_bartolotti_sum",
+    "en_robles_bartolotti_count",
+    "mbparam_IS",
+    "mbparam_QS"
+  ],
+  "array_checksums": {
+    "block_000": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "f5f79f7830b80f84efa5ad4f7a192537dbf47bda48e09a4d8172bd6dd9212ba9"
+    },
+    "block_001": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "7322334e2878672d10a9f65222207dfdc5fb3b4b80305140c3661b6e78a4a179"
+    },
+    "block_002": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "345567689a95a9e2e05b5aa5235f9ca09bf084d05f880887f7075621b7266034"
+    },
+    "block_003": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "e298e55f9cca9ac8b94ccf29454f6bd7bf14e3dbf705ce643dd0a8e22ea6f1b3"
+    },
+    "block_004": {
+      "shape": [
+        102,
+        17
+      ],
+      "dtype": "<f8",
+      "sha256": "1586f7e8842e6fce7d9c61e0697f6c097740d985d718adab89746fcb1ad1a7c7"
+    },
+    "block_005": {
+      "shape": [
+        102,
+        17
+      ],
+      "dtype": "<f8",
+      "sha256": "fb910087f4a0faab40aed01bc3adf4d9a527698a5c9e41d199f67becac6d2d90"
+    },
+    "block_006": {
+      "shape": [
+        102,
+        3
+      ],
+      "dtype": "<f8",
+      "sha256": "df835658e17a6b2e529b07987d574eb4c36584c89cafb3fca5069453a9f66928"
+    },
+    "block_007": {
+      "shape": [
+        102,
+        13
+      ],
+      "dtype": "<f8",
+      "sha256": "8350c35e2dda43bf1a349658ea827f12cb51a589e30a8b76371eb4ba71b10051"
+    },
+    "block_008": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "46e7d2281b9d597ff4e08ee259a6dd9e6fe7da8bdd5bd63e30bf257691ae44ec"
+    },
+    "block_009": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "a099c7b128307a50d27194997ace5ec7e9f49d459031f511a364f0ddf1be1821"
+    },
+    "block_010": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "a6ec2c0938b0f318c71fc7ffbf69f7e04c5c333a4cfd47d82916d41a739a2701"
+    },
+    "block_011": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "67bb66136c8a325e33ff561aae019832f8deffc972b843147e91d9ecfb722fae"
+    },
+    "block_012": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "cbb6c7df6d7c65fedd253a2016e1383a695d800c486e3b7e0878a8ae5daebe5f"
+    },
+    "block_013": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "d377f36a921d3c053442a4b792846868a43cdea43e4104f0444e060cb8b445ac"
+    },
+    "block_014": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "36a71fed988414d65f405d40bdf0127c94c33d0e73332a0b0b244f5168cad684"
+    },
+    "block_015": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "aff6cdec984570541b1a31742e610d303019c42471b8d489d10053604c8d8b2f"
+    },
+    "block_016": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "ccf67e1a48c389cf559ddd5aeb9d78100a47b7a696350b83f55cb2040eba0c9d"
+    },
+    "block_017": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "f7190415019ea518b71be93d9627e59f4d5bc36a86c2031690904ffd71b355f3"
+    },
+    "block_018": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "064f9be08334fbe87644728954eec005fb2516197dbd74ae0809c399de5e27c7"
+    },
+    "block_019": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "5e515f09d96b42be0c3da21ff234c2bfbcc3f1bbbc676b1c8c101fc568e331aa"
+    },
+    "block_020": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "5f63d9ab644f2b09238e0572f98954f3531fe2426eeec504b12c85eaed3a0668"
+    },
+    "block_021": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "d13aa168f2a97b7adf2495c70fd9fbee18db16d382ed559a1565196152b210fd"
+    },
+    "block_022": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "d3d0150e07350fbc685a9fe8bf35b740da28895cb3538ebd870d5e24080047cf"
+    },
+    "block_023": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "c4702814c39b1e4d77cd7a486d1fba182a0d2704c941821890b495eb362eb5ee"
+    },
+    "block_024": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "6494ef94f825ec96431496be43b20b8c8b11e94a8c426f26faaaeb633ebce272"
+    },
+    "block_025": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "190c488e697348e8c6cdd627f7611bd6b457d3180bc6779b167ac6f9939b5563"
+    },
+    "block_026": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "7f2a753461e65492d43abf0d5fcdd3383c78e0c02d9eef51969013814d6bfb85"
+    },
+    "block_027": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "7da64e92c683413e10b0996d1e9961fd20255eae56cdf6d288f69f7cb07b4869"
+    },
+    "block_028": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "3844bd9075abe900ee8c8e2d33722f14e0fa2449b30a3165a7891cd83c35ff75"
+    },
+    "block_029": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "08511bbeff24ba453537dada6c66046b6086ac849ccb4009adf4df3be4bba9b0"
+    },
+    "block_030": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "a5836197b899bb52fbb9d562b2cfecdd16b5292292768345ff8100d26e3874f2"
+    },
+    "block_031": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "6494ef94f825ec96431496be43b20b8c8b11e94a8c426f26faaaeb633ebce272"
+    },
+    "block_032": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "190c488e697348e8c6cdd627f7611bd6b457d3180bc6779b167ac6f9939b5563"
+    },
+    "block_033": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "4d9479367e5a08dc4e302f9f2abc5bcba4252361edaf3a6602ff0f6cc14ec1a5"
+    },
+    "block_034": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "fbb8ecb38f22cb19d711187ce9f6cbf4960e7b4c154ea3b972762d5aa5f010dd"
+    },
+    "block_035": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "00d31758bebada7d50bb3a7e2ea76cdf04a64f7e77600a5641a7cf188825c122"
+    },
+    "block_036": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "af30e0fa404e9d52c4685420df5b95d6bea2a3fdc79dac1a1996f59243b74a05"
+    },
+    "block_037": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "7bc2aa6e9fc02f33e81991e26896cf79629181063030aaa6e23591dd3e0223d2"
+    },
+    "block_038": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "6494ef94f825ec96431496be43b20b8c8b11e94a8c426f26faaaeb633ebce272"
+    },
+    "block_039": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "190c488e697348e8c6cdd627f7611bd6b457d3180bc6779b167ac6f9939b5563"
+    },
+    "block_040": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "66195b7ad1d8f5994f38b7895ebb52cbf60795c68fd5233b677b13355df1a5a4"
+    },
+    "block_041": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "a4d7664d49cd2d80c734c8c7e6bbe1f31d43335b22942b479cbd342ba45e1f14"
+    },
+    "block_042": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "f44b84deeab22079ada7c1bb0d09f06aa6916fcbb94e97fd618ac68431ec4bee"
+    },
+    "block_043": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "1beff4258ccc6726e67c7cc1182407b2f8c87903d783c9afa25cbda6b80583bd"
+    },
+    "block_044": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "e7ba1786b34b85b53c95b8d147cd302dd03bd5fb626d2c560db13bfc31473ed4"
+    },
+    "block_045": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "6494ef94f825ec96431496be43b20b8c8b11e94a8c426f26faaaeb633ebce272"
+    },
+    "block_046": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "190c488e697348e8c6cdd627f7611bd6b457d3180bc6779b167ac6f9939b5563"
+    },
+    "block_047": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "80d152e47cea1aaa509a067aab13359f4b502b1ec941a115f08f21837d652d6b"
+    },
+    "block_048": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "91f63cfb92387bad5000c4c973752f270edac52d93678599de4426212f395655"
+    },
+    "block_049": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "1973c01cdd1bcbbb9a80a96f739109cbdba551c5c6ac6e9d547af7e87a3e4e72"
+    },
+    "block_050": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "66ac4ece46f2a4a79c1f579c0a5571c5c756cc247a8909af15318c313ff85a73"
+    },
+    "block_051": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "f6e03a658a1e0015f4fb0f3998700f74f987b178af2f46304a27c96411ea40f7"
+    },
+    "block_052": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "cbe01efc87eba3c75af81d09bdadd925a07842d79b3853dc4572f08a5911d5ab"
+    },
+    "block_053": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "70415aec366dedab0ca866223179341517e606de675bd8b433d2bf96b0bd934f"
+    },
+    "block_054": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "3c085b50814655d7a7a69f900ca520bd717b64cf5a30eed7f97ae695ed4e6f7e"
+    },
+    "block_055": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "ebd26e99eadbb7d9b9648f95b831785a0de964433eda75e43f2c9ae408906023"
+    },
+    "block_056": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "4d02761d7dc65bd2ad46dbc94c0645a5647fa6a8e926503aabc66e70baffadbc"
+    },
+    "block_057": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "b366a881ab77434abd34e708d218d4dfc73c32ac3b79fae0d5377d2d21f3807b"
+    },
+    "block_058": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "1fc38491acfdc151eac674ac25edabda97b398e895e3d99ec5ec562f217ebf35"
+    },
+    "block_059": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "6494ef94f825ec96431496be43b20b8c8b11e94a8c426f26faaaeb633ebce272"
+    },
+    "block_060": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "190c488e697348e8c6cdd627f7611bd6b457d3180bc6779b167ac6f9939b5563"
+    },
+    "block_061": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "bfeecc7b95067b3323b7919250826dab871bf4112cc54ffa939b8c0841773752"
+    },
+    "block_062": {
+      "shape": [
+        102,
+        1
+      ],
+      "dtype": "<f8",
+      "sha256": "9833161eb3c1ec9f85d1028c14d9c9fbe0a6d65d7c3e586e6fa37f0ab0491333"
+    },
+    "block_063": {
+      "shape": [
+        102,
+        4
+      ],
+      "dtype": "<f8",
+      "sha256": "788487342a76155ad2ae1d1d16ee266cf7cb402a2c852d5eb5c7653d60c8a36b"
+    },
+    "y_observed": {
+      "shape": [
+        102
+      ],
+      "dtype": "<f8",
+      "sha256": "f0bcad67e7ea27e24c59400dd7b87de9e8fedb9db0aa4a57b06f9f04c6fb0979"
+    },
+    "y": {
+      "shape": [
+        102
+      ],
+      "dtype": "<f8",
+      "sha256": "f0bcad67e7ea27e24c59400dd7b87de9e8fedb9db0aa4a57b06f9f04c6fb0979"
+    },
+    "y_encoded": {
+      "shape": [
+        102
+      ],
+      "dtype": "<i8",
+      "sha256": "5cc8ea778833d6791731c4a2d6124bd193bc56ecb7e3e440bad1244552320396"
+    },
+    "compound_id": {
+      "shape": [
+        102
+      ],
+      "dtype": "<U7",
+      "sha256": "06b6c60c6d6db5076046b993ca8084ec17e153d060f16aaf2f4dcc3598dcc6f8"
+    },
+    "fe_idx": {
+      "shape": [
+        102
+      ],
+      "dtype": "<i8",
+      "sha256": "1b9cbf42bf7edec73d4fffeb03fa8a61a4d0ec15b6b91f37561f1f9b53b4f65a"
+    },
+    "parent_indices": {
+      "shape": [
+        102
+      ],
+      "dtype": "<i8",
+      "sha256": "137b073ccaa9353dea9ab02a1c8bc2197bfdf6b0f8c83b75cf116b9d208b61a8"
+    },
+    "X_selected": {
+      "shape": [
+        102,
+        73
+      ],
+      "dtype": "<f8",
+      "sha256": "c70d268a5f3658f652a3ba04f747183e613fa504c43efd73f530cfff2e1b88b5"
+    }
+  },
+  "row_identity": "computed_only",
+  "pca_policy": "historical independently fitted augmentation PCA retained"
+}

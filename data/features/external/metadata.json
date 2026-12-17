@@ -1,0 +1,84 @@
+{
+  "historical_case_count": 31,
+  "feature_sets": [
+    {
+      "source": "UMA",
+      "target": "IS",
+      "subset": "all",
+      "n_samples": 31
+    },
+    {
+      "source": "UMA",
+      "target": "QS",
+      "subset": "all",
+      "n_samples": 31
+    },
+    {
+      "source": "UMA",
+      "target": "OS",
+      "subset": "all",
+      "n_samples": 31
+    },
+    {
+      "source": "UMA",
+      "target": "SPFE",
+      "subset": "all",
+      "n_samples": 31
+    },
+    {
+      "source": "UMA",
+      "target": "SP",
+      "subset": "odd",
+      "n_samples": 28
+    },
+    {
+      "source": "UMA",
+      "target": "SP",
+      "subset": "even",
+      "n_samples": 3
+    },
+    {
+      "source": "SCXRD",
+      "target": "IS",
+      "subset": "all",
+      "n_samples": 16
+    },
+    {
+      "source": "SCXRD",
+      "target": "QS",
+      "subset": "all",
+      "n_samples": 16
+    },
+    {
+      "source": "SCXRD",
+      "target": "OS",
+      "subset": "all",
+      "n_samples": 16
+    },
+    {
+      "source": "SCXRD",
+      "target": "SPFE",
+      "subset": "all",
+      "n_samples": 16
+    },
+    {
+      "source": "SCXRD",
+      "target": "SP",
+      "subset": "odd",
+      "n_samples": 13
+    },
+    {
+      "source": "SCXRD",
+      "target": "SP",
+      "subset": "even",
+      "n_samples": 3
+    }
+  ],
+  "blocked_parts": [],
+  "reference_source": "explicit r-number mapping and processed paper table",
+  "historical_corrections": [
+    "The historical plotting script forces the FeOS judgment for original entry 68. Saved correctness columns are preserved separately from new model scoring.",
+    "Processed manuscript predictions differ from some earlier prediction tables. They are retained as historical outputs, never substituted for fresh predictions."
+  ],
+  "status": "complete_input_contracts"
+}

@@ -1,0 +1,134 @@
+{
+  "feature_names": [
+    "rmsd_linear",
+    "rmsd_bent",
+    "rmsd_trigonal_planar",
+    "rmsd_t_shape",
+    "rmsd_trigonal_pyramidal",
+    "rmsd_tetrahedral",
+    "rmsd_square_planar",
+    "rmsd_seesaw",
+    "rmsd_trigonal_bipyramidal",
+    "rmsd_square_pyramidal",
+    "rmsd_pentagonal_planar",
+    "rmsd_octahedral",
+    "rmsd_pentagonal_pyramidal",
+    "rmsd_trigonal_prismatic",
+    "rmsd_pentagonal_bipyramidal",
+    "rmsd_square_antiprismatic",
+    "rmsd_tricapped_trigonal_prismatic",
+    "coord_bond_max_distance",
+    "coord_bond_std_distance",
+    "coord_bond_deviation_pct_min",
+    "coord_bond_deviation_pct_max",
+    "coordination_atom_sphericity",
+    "en_pauling_mean",
+    "en_pauling_std",
+    "en_pauling_max",
+    "en_pauling_sum",
+    "en_allen_mean",
+    "en_allen_std",
+    "en_allen_min",
+    "en_allen_sum",
+    "en_allen_missing",
+    "en_ghosh_mean",
+    "en_ghosh_sum",
+    "en_ghosh_missing",
+    "en_gunnarsson_lundqvist_std",
+    "en_gunnarsson_lundqvist_max",
+    "en_gunnarsson_lundqvist_sum",
+    "en_gunnarsson_lundqvist_count",
+    "en_gunnarsson_lundqvist_missing",
+    "en_miedema_mean",
+    "en_miedema_std",
+    "en_miedema_min",
+    "en_miedema_max",
+    "en_miedema_missing",
+    "en_robles_bartolotti_mean",
+    "en_robles_bartolotti_min",
+    "mbparam_IS"
+  ],
+  "model_experiment": "SPFE_uma",
+  "subset": "all",
+  "source": "SCXRD",
+  "label_mapping": [
+    {
+      "label": 1.0,
+      "encoded": 0
+    },
+    {
+      "label": 2.0,
+      "encoded": 1
+    },
+    {
+      "label": 3.0,
+      "encoded": 2
+    },
+    {
+      "label": 4.0,
+      "encoded": 3
+    },
+    {
+      "label": 5.0,
+      "encoded": 4
+    },
+    {
+      "label": 6.0,
+      "encoded": 5
+    }
+  ],
+  "array_checksums": {
+    "X": {
+      "shape": [
+        16,
+        47
+      ],
+      "dtype": "<f8",
+      "sha256": "b94f4ab8a6c80e84128451c1199db2257ce466a69c412320a186e2d8b6a5e6af"
+    },
+    "y_observed": {
+      "shape": [
+        16
+      ],
+      "dtype": "<f8",
+      "sha256": "cb11833421f513f3267fa4724d0b543a63f52eddf8c1d05bb48e1dd5a80f0082"
+    },
+    "y_encoded": {
+      "shape": [
+        16
+      ],
+      "dtype": "<i8",
+      "sha256": "30f02f73e124a3e101877dc58f265b9dbda1115200ff3b77f6e18a380b42a787"
+    },
+    "paper_id": {
+      "shape": [
+        16
+      ],
+      "dtype": "<U3",
+      "sha256": "06f662ceff545489e13102fd0066def57532da14125437fa810f2a8a42094d4b"
+    },
+    "compound_id": {
+      "shape": [
+        16
+      ],
+      "dtype": "<U2",
+      "sha256": "b2419f595a96d3cb7fb30fd857a346bdd65a801addc184758158a986af8d9079"
+    },
+    "fe_idx": {
+      "shape": [
+        16
+      ],
+      "dtype": "<i8",
+      "sha256": "07a38f724172bb1bcf8af24242a5e3586397e600375f6e2e35acf58cb8b7e0ef"
+    },
+    "reference_fold_predictions": {
+      "shape": [
+        16,
+        5
+      ],
+      "dtype": "<i8",
+      "sha256": "4265ab066d12a0e699ececb62eaef01c6eb884d9df28bbc3ae59bb1f84723c88"
+    }
+  },
+  "reference_scope": "current persisted models and reconstructed descriptors; not asserted identical to manuscript predictions"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "target": "IS",
+    "subset": "all",
+    "status": "bound",
+    "experiment": "IS_uma_aug"
+  },
+  {
+    "target": "QS",
+    "subset": "all",
+    "status": "bound",
+    "experiment": "QS_uma_aug"
+  },
+  {
+    "target": "OS",
+    "subset": "all",
+    "status": "bound",
+    "experiment": "OS_uma"
+  },
+  {
+    "target": "SPFE",
+    "subset": "all",
+    "status": "bound",
+    "experiment": "SPFE_uma"
+  },
+  {
+    "target": "SP",
+    "subset": "odd",
+    "status": "bound",
+    "experiment": "SP_uma"
+  },
+  {
+    "target": "SP",
+    "subset": "even",
+    "status": "bound",
+    "experiment": "SP_uma"
+  }
+]

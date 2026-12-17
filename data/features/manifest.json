@@ -1,0 +1,704 @@
+{
+  "schema": "moss-predict-derived-features-v1",
+  "status": "candidate_full_reproduction_review",
+  "created_utc": "2026-11-07T02:13:18.636476+00:00",
+  "source_revision": "a384a4b2b4b15bb84bfed3af116bea274fa4a80e",
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2"
+  },
+  "experiments": [
+    {
+      "id": "IS_dft_without_mb",
+      "target": "IS",
+      "paper_references": [
+        "Table 1: IS, dft_without_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 623,
+          "n_candidate_features": 116,
+          "n_selected_features": 64,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "IS_dft_with_mb",
+      "target": "IS",
+      "paper_references": [
+        "Table 1: IS, dft_with_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 623,
+          "n_candidate_features": 121,
+          "n_selected_features": 50,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "IS_uma",
+      "target": "IS",
+      "paper_references": [
+        "Table 2: IS, uma"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 623,
+          "n_candidate_features": 116,
+          "n_selected_features": 66,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "IS_uma_aug",
+      "target": "IS",
+      "paper_references": [
+        "Table 2: IS, uma_aug"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 623,
+          "n_candidate_features": 116,
+          "n_selected_features": 86,
+          "augmentations": [
+            {
+              "source": "dft",
+              "n_samples": 623
+            },
+            {
+              "source": "xrd",
+              "n_samples": 514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QS_dft_without_mb",
+      "target": "QS",
+      "paper_references": [
+        "Table 1: QS, dft_without_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 116,
+          "n_selected_features": 58,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "QS_dft_with_mb",
+      "target": "QS",
+      "paper_references": [
+        "Table 1: QS, dft_with_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 121,
+          "n_selected_features": 60,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "QS_uma",
+      "target": "QS",
+      "paper_references": [
+        "Table 2: QS, uma"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 116,
+          "n_selected_features": 54,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "QS_uma_aug",
+      "target": "QS",
+      "paper_references": [
+        "Table 2: QS, uma_aug"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 116,
+          "n_selected_features": 74,
+          "augmentations": [
+            {
+              "source": "dft",
+              "n_samples": 624
+            },
+            {
+              "source": "xrd",
+              "n_samples": 514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OS_dft_without_mb",
+      "target": "OS",
+      "paper_references": [
+        "Table 1: OS, dft_without_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 115,
+          "n_selected_features": 59,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "OS_dft_with_mb",
+      "target": "OS",
+      "paper_references": [
+        "Table 1: OS, dft_with_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 120,
+          "n_selected_features": 82,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "OS_uma",
+      "target": "OS",
+      "paper_references": [
+        "Table 2: OS, uma"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 115,
+          "n_selected_features": 29,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "OS_uma_aug",
+      "target": "OS",
+      "paper_references": [
+        "Table 2: OS, uma_aug"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 115,
+          "n_selected_features": 63,
+          "augmentations": [
+            {
+              "source": "dft",
+              "n_samples": 624
+            },
+            {
+              "source": "xrd",
+              "n_samples": 514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SPFE_dft_without_mb",
+      "target": "SPFE",
+      "paper_references": [
+        "Table 1: SPFE, dft_without_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 335,
+          "n_selected_features": 107,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "SPFE_dft_with_mb",
+      "target": "SPFE",
+      "paper_references": [
+        "Table 1: SPFE, dft_with_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 118,
+          "n_selected_features": 66,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "SPFE_uma",
+      "target": "SPFE",
+      "paper_references": [
+        "Table 2: SPFE, uma"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 115,
+          "n_selected_features": 47,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "SPFE_uma_aug",
+      "target": "SPFE",
+      "paper_references": [
+        "Table 2: SPFE, uma_aug"
+      ],
+      "subsets": [
+        {
+          "subset": "all",
+          "n_samples": 624,
+          "n_candidate_features": 115,
+          "n_selected_features": 65,
+          "augmentations": [
+            {
+              "source": "dft",
+              "n_samples": 624
+            },
+            {
+              "source": "xrd",
+              "n_samples": 514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SP_dft_without_mb",
+      "target": "SP",
+      "paper_references": [
+        "Table 1: SP, dft_without_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "odd",
+          "n_samples": 274,
+          "n_candidate_features": 114,
+          "n_selected_features": 39,
+          "augmentations": []
+        },
+        {
+          "subset": "even",
+          "n_samples": 102,
+          "n_candidate_features": 113,
+          "n_selected_features": 39,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "SP_dft_with_mb",
+      "target": "SP",
+      "paper_references": [
+        "Table 1: SP, dft_with_mb"
+      ],
+      "subsets": [
+        {
+          "subset": "odd",
+          "n_samples": 274,
+          "n_candidate_features": 114,
+          "n_selected_features": 39,
+          "augmentations": []
+        },
+        {
+          "subset": "even",
+          "n_samples": 102,
+          "n_candidate_features": 113,
+          "n_selected_features": 39,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "SP_uma",
+      "target": "SP",
+      "paper_references": [
+        "Table 2: SP, uma"
+      ],
+      "subsets": [
+        {
+          "subset": "odd",
+          "n_samples": 274,
+          "n_candidate_features": 114,
+          "n_selected_features": 37,
+          "augmentations": []
+        },
+        {
+          "subset": "even",
+          "n_samples": 102,
+          "n_candidate_features": 113,
+          "n_selected_features": 36,
+          "augmentations": []
+        }
+      ]
+    },
+    {
+      "id": "SP_uma_aug",
+      "target": "SP",
+      "paper_references": [
+        "Table 2: SP, uma_aug"
+      ],
+      "subsets": [
+        {
+          "subset": "odd",
+          "n_samples": 274,
+          "n_candidate_features": 114,
+          "n_selected_features": 73,
+          "augmentations": [
+            {
+              "source": "dft",
+              "n_samples": 274
+            },
+            {
+              "source": "xrd",
+              "n_samples": 198
+            }
+          ]
+        },
+        {
+          "subset": "even",
+          "n_samples": 102,
+          "n_candidate_features": 113,
+          "n_selected_features": 73,
+          "augmentations": [
+            {
+              "source": "dft",
+              "n_samples": 102
+            },
+            {
+              "source": "xrd",
+              "n_samples": 86
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "baselines": [
+    {
+      "source": "dft",
+      "target": "IS",
+      "n_samples": 623
+    },
+    {
+      "source": "dft",
+      "target": "QS",
+      "n_samples": 624
+    },
+    {
+      "source": "uma",
+      "target": "IS",
+      "n_samples": 623
+    },
+    {
+      "source": "uma",
+      "target": "QS",
+      "n_samples": 624
+    }
+  ],
+  "files": {
+    "baselines/dft_IS/calibration_coefficients.json": "eb353515474cf7b5435920d483983c1f797ccb61973841a0b167e54aa06d8cb8",
+    "baselines/dft_IS/features.npz": "1d346decaf18f64bad4e34d69f2491f49acc7f7d910883ad3fe7cec93d4ad175",
+    "baselines/dft_IS/metadata.json": "996753a2f086c387c3d7660545adc56511d59477fd5425969fda77aeae41e581",
+    "baselines/dft_IS/samples.csv": "50be10c9bbf74a7271319047c27f82c654776b3f0dec4156bc314321c77df407",
+    "baselines/dft_IS/splits.json": "62abfd9a21a57219189a5d0cd84fee050a9b2b1e15e1d2a12f1706e5a8770f8e",
+    "baselines/dft_QS/calibration_coefficients.json": "9d13d4716b916a7a71def09a55a65671ca6a46ee921cbda79672c508b53a4a5e",
+    "baselines/dft_QS/features.npz": "a1b4377e1a1b8a6a32f8401f76587f7c202ef43e3b76616da8f28dc6d36c69e9",
+    "baselines/dft_QS/metadata.json": "4dfa67cd306e1c89394b0e5a1bddf6b6b1969cb9402cea204fae487f97b5d979",
+    "baselines/dft_QS/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "baselines/dft_QS/splits.json": "a7e1a1bd7a36f972553e2ca106e0ace5e0a3742fac7f4f4cc28493c57126bc8f",
+    "baselines/uma_IS/calibration_coefficients.json": "380db4867a8855fcfee6efce4094361c948d66f47624f61aadb38fc76357b1ce",
+    "baselines/uma_IS/features.npz": "ce56084aa81db00013930ab78b72374de4e6f15a5b48647d45aaa3f5bddfb35d",
+    "baselines/uma_IS/metadata.json": "55ec2ad2b1404bbc4c57ae3477e6cccb9490ed22826c0947914624b74a5bd0ff",
+    "baselines/uma_IS/samples.csv": "50be10c9bbf74a7271319047c27f82c654776b3f0dec4156bc314321c77df407",
+    "baselines/uma_IS/splits.json": "62abfd9a21a57219189a5d0cd84fee050a9b2b1e15e1d2a12f1706e5a8770f8e",
+    "baselines/uma_QS/calibration_coefficients.json": "9d13d4716b916a7a71def09a55a65671ca6a46ee921cbda79672c508b53a4a5e",
+    "baselines/uma_QS/features.npz": "37b5eaaa942a3af581a8e0b5777f38b87f638408b88f48bc9e941d7e0aae2a2c",
+    "baselines/uma_QS/metadata.json": "120f08def4bad4309611880e2d0b331212f41d65571b7080cbfa3bef97ebde35",
+    "baselines/uma_QS/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "baselines/uma_QS/splits.json": "a7e1a1bd7a36f972553e2ca106e0ace5e0a3742fac7f4f4cc28493c57126bc8f",
+    "experiments/IS_dft_with_mb/all/feature_manifest.json": "8ff71ae15e3c0b7657f41d151595a79c12efcb9ee860cffbcc95c9436b655fa6",
+    "experiments/IS_dft_with_mb/all/features.npz": "a0b91c352b2f8d643b0bed1dc3bf4bbbb33bff8349c5482454b0cba89ee49332",
+    "experiments/IS_dft_with_mb/all/labels.json": "ef30de66284b6b88309f95060c709f54b2e90709c85a7e617f2f3c1c195011ba",
+    "experiments/IS_dft_with_mb/all/samples.csv": "50be10c9bbf74a7271319047c27f82c654776b3f0dec4156bc314321c77df407",
+    "experiments/IS_dft_with_mb/all/splits.json": "62abfd9a21a57219189a5d0cd84fee050a9b2b1e15e1d2a12f1706e5a8770f8e",
+    "experiments/IS_dft_with_mb/experiment.json": "5416c9ba4aa77b88ec3db2c1977cbaba4bc9bcbea585087039232976aced85ac",
+    "experiments/IS_dft_without_mb/all/feature_manifest.json": "138d57276b0e15725bf64c7f29bff3d5ad1d5b8cd116571e4f4df4c14606efd7",
+    "experiments/IS_dft_without_mb/all/features.npz": "e726d3a12a9fd8cb41dfd436b5ba933f27856da8ddf9320f67fef055331a0a5e",
+    "experiments/IS_dft_without_mb/all/labels.json": "ef30de66284b6b88309f95060c709f54b2e90709c85a7e617f2f3c1c195011ba",
+    "experiments/IS_dft_without_mb/all/samples.csv": "50be10c9bbf74a7271319047c27f82c654776b3f0dec4156bc314321c77df407",
+    "experiments/IS_dft_without_mb/all/splits.json": "62abfd9a21a57219189a5d0cd84fee050a9b2b1e15e1d2a12f1706e5a8770f8e",
+    "experiments/IS_dft_without_mb/experiment.json": "bbe57ed945e97d304e4df1f32ce627ecc6fd88ebc928c56435e7c12701bd71c8",
+    "experiments/IS_uma/all/feature_manifest.json": "8fb5cd1ca33a8540c54cc1b2dcbc5b1d37f8422b3e9a263ebb720f7a53c8bcf8",
+    "experiments/IS_uma/all/features.npz": "98024fc7b07d3b38208365402dd79331314be5ee45984ddfe54b535b439fa33f",
+    "experiments/IS_uma/all/labels.json": "ef30de66284b6b88309f95060c709f54b2e90709c85a7e617f2f3c1c195011ba",
+    "experiments/IS_uma/all/samples.csv": "50be10c9bbf74a7271319047c27f82c654776b3f0dec4156bc314321c77df407",
+    "experiments/IS_uma/all/splits.json": "62abfd9a21a57219189a5d0cd84fee050a9b2b1e15e1d2a12f1706e5a8770f8e",
+    "experiments/IS_uma/experiment.json": "874fc4a29d5649b4619f059b75843b5585e678444d9e67c7d6a6166fb01bd540",
+    "experiments/IS_uma_aug/all/augmentations/dft/feature_manifest.json": "d01234040432560d52cac0da0e615a888cdf93d65b40b9c6a79723150553a50f",
+    "experiments/IS_uma_aug/all/augmentations/dft/features.npz": "0ff631bf215c41f312ada201e30f1fcbf349b9e15146fba8292307571ba106e8",
+    "experiments/IS_uma_aug/all/augmentations/dft/fold_membership.npz": "fce259681ff627f8f4076f52b086078e8fcd18fc93f5880652ffb2300a9b748e",
+    "experiments/IS_uma_aug/all/augmentations/dft/samples.csv": "d233ca3d72429820199d302008914382fa1bcf49de69a5213e43294c8b333057",
+    "experiments/IS_uma_aug/all/augmentations/xrd/feature_manifest.json": "833bf9d9d2e4a97283f49e897ef5b92447561633dd9f40f04f7d326073c1dfbb",
+    "experiments/IS_uma_aug/all/augmentations/xrd/features.npz": "4d366529e26d5cf56e23d3564bff8721146bd86540e1622870e55c402e21f376",
+    "experiments/IS_uma_aug/all/augmentations/xrd/fold_membership.npz": "9c2b6f38de0581462e6ff23d35ebfc8ba4e9bda510bedddaac87da0296469bfe",
+    "experiments/IS_uma_aug/all/augmentations/xrd/samples.csv": "e68a9b5ad803d93614e13bd9e965410e0e6461360f8b5cf015abb176f96b0c02",
+    "experiments/IS_uma_aug/all/feature_manifest.json": "268ece1e4a22cc16babd98567001be5ce134ee64b19c2f59c83722fc8aabab7e",
+    "experiments/IS_uma_aug/all/features.npz": "fa7ff173cd9aabcff0687d76a16211dd901aaf4d1c5c240fd958385544c507b2",
+    "experiments/IS_uma_aug/all/labels.json": "ef30de66284b6b88309f95060c709f54b2e90709c85a7e617f2f3c1c195011ba",
+    "experiments/IS_uma_aug/all/samples.csv": "50be10c9bbf74a7271319047c27f82c654776b3f0dec4156bc314321c77df407",
+    "experiments/IS_uma_aug/all/splits.json": "62abfd9a21a57219189a5d0cd84fee050a9b2b1e15e1d2a12f1706e5a8770f8e",
+    "experiments/IS_uma_aug/experiment.json": "2dfbdc56e69386353bea60f6bd726f9b3be979c5d8a00836e27996801281d175",
+    "experiments/OS_dft_with_mb/all/feature_manifest.json": "9c5e9040a18ce45a3561f656c8514fad68369566c6bebb3286f1f9758d834721",
+    "experiments/OS_dft_with_mb/all/features.npz": "555506cdc44aec15f957b408cb392e4783648fb8af4cdfd7c6f2df7b6ce226c1",
+    "experiments/OS_dft_with_mb/all/labels.json": "f82503def49eb6ab40418aa886e9a1a4d461f9942537fd2ce1ae257c2d725e94",
+    "experiments/OS_dft_with_mb/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/OS_dft_with_mb/all/splits.json": "9ddee4267419ca81ae5704a0744544eaf1fa8935e14407be47dd45a1227b29ab",
+    "experiments/OS_dft_with_mb/experiment.json": "23753196203d736a23b787daf0f3cb3f7d8bd4901c2c6e6d647fb68afb56590e",
+    "experiments/OS_dft_without_mb/all/feature_manifest.json": "c830fa67bf1c8aaebc55a390cd9d0c671d6a526039c0f905e24779aa2da1e1d2",
+    "experiments/OS_dft_without_mb/all/features.npz": "2a008a5dc2c62db7c1bc79f12af2b7ffebf5bc533cc24d6a851bbf4efbe71729",
+    "experiments/OS_dft_without_mb/all/labels.json": "f82503def49eb6ab40418aa886e9a1a4d461f9942537fd2ce1ae257c2d725e94",
+    "experiments/OS_dft_without_mb/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/OS_dft_without_mb/all/splits.json": "9ddee4267419ca81ae5704a0744544eaf1fa8935e14407be47dd45a1227b29ab",
+    "experiments/OS_dft_without_mb/experiment.json": "20ee0ad567fbf91456250b45384ffeb71c20cbf32cd448ca0f769cde939ec67e",
+    "experiments/OS_uma/all/feature_manifest.json": "933f452f338dbee971da81440fb7619bd91f522d22f8e362cf078c117aef42b7",
+    "experiments/OS_uma/all/features.npz": "fc1c34bc772bcf7043641586486263ef3abc132f1708033cec35a88b68069e8c",
+    "experiments/OS_uma/all/labels.json": "f82503def49eb6ab40418aa886e9a1a4d461f9942537fd2ce1ae257c2d725e94",
+    "experiments/OS_uma/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/OS_uma/all/splits.json": "9ddee4267419ca81ae5704a0744544eaf1fa8935e14407be47dd45a1227b29ab",
+    "experiments/OS_uma/experiment.json": "dc50a26b0bd1c72ee73a103ebd19969e911b9d2d65a7a5b7991a6d6f7f3782fc",
+    "experiments/OS_uma_aug/all/augmentations/dft/feature_manifest.json": "83057e8c81ef815486b72b819ca2cbb7e21436d7834fb44d7af7344373fe5db9",
+    "experiments/OS_uma_aug/all/augmentations/dft/features.npz": "eaa6dbef19589a7391965a9346091168ae8c9d12d8e82583ed7104874d4a99e0",
+    "experiments/OS_uma_aug/all/augmentations/dft/fold_membership.npz": "06d9549eac9056409d2de7ebda96e25caf1f02b17e32252d70a7ae457a827a7b",
+    "experiments/OS_uma_aug/all/augmentations/dft/samples.csv": "ff3a28a777b22b952623f4859d5fcdf839106ae661dc7ccb77c71cce039e98b8",
+    "experiments/OS_uma_aug/all/augmentations/xrd/feature_manifest.json": "56e1aa629c36759e3ebfcd939272c3592ff2925910d15bcf33bea122dc52351f",
+    "experiments/OS_uma_aug/all/augmentations/xrd/features.npz": "c09b7ea2117c0707bf7f054700bf9a17298a6ee710c2fc633f7eacdfe589df16",
+    "experiments/OS_uma_aug/all/augmentations/xrd/fold_membership.npz": "425a109155c2bcdb38607ce0a2e647c63b9c1703771b1562f288f3a47a7ea445",
+    "experiments/OS_uma_aug/all/augmentations/xrd/samples.csv": "f64d30c46e2dd5d7bb6dd7dba69c1afa927176bc0159e324cf63589a223e88ce",
+    "experiments/OS_uma_aug/all/feature_manifest.json": "0d937b148a633af5ec9a24c03089ecd45ec04ba3391fba4a2f1dd6e29acd3951",
+    "experiments/OS_uma_aug/all/features.npz": "1afe3312da828adcbd1dcda96d2f0f0447e8daa5103061749254b6d7f9244d71",
+    "experiments/OS_uma_aug/all/labels.json": "f82503def49eb6ab40418aa886e9a1a4d461f9942537fd2ce1ae257c2d725e94",
+    "experiments/OS_uma_aug/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/OS_uma_aug/all/splits.json": "9ddee4267419ca81ae5704a0744544eaf1fa8935e14407be47dd45a1227b29ab",
+    "experiments/OS_uma_aug/experiment.json": "955e264a1eaff54a81a089a99d26ea4d563c2e3951d3e399e565244f7be5186d",
+    "experiments/QS_dft_with_mb/all/feature_manifest.json": "fb20298eee821e8908546ce08aa79e00e9eb72db3644db551526a51ff5b7b1f5",
+    "experiments/QS_dft_with_mb/all/features.npz": "9d025ca706b667cdb0b357d36c3c2cc595c9952cca03233c18de20b1ad4f6f14",
+    "experiments/QS_dft_with_mb/all/labels.json": "521c62d88ff6cd749490bc0c958a63d4b9abf9b2698aec82e083e826dba1865e",
+    "experiments/QS_dft_with_mb/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/QS_dft_with_mb/all/splits.json": "a7e1a1bd7a36f972553e2ca106e0ace5e0a3742fac7f4f4cc28493c57126bc8f",
+    "experiments/QS_dft_with_mb/experiment.json": "1b819d266c0ebcb41b56085dfbd0f6e094216f685b2a0e9a137826e02d0fe591",
+    "experiments/QS_dft_without_mb/all/feature_manifest.json": "2abdfde353dc8e42ecd1c86fb005fe8b910b13e0f8737ab2fe543a6d05c89365",
+    "experiments/QS_dft_without_mb/all/features.npz": "c12846737c8663dca58efb0f275c65e71ea0e5f2c97006102fa004cbe4619291",
+    "experiments/QS_dft_without_mb/all/labels.json": "521c62d88ff6cd749490bc0c958a63d4b9abf9b2698aec82e083e826dba1865e",
+    "experiments/QS_dft_without_mb/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/QS_dft_without_mb/all/splits.json": "a7e1a1bd7a36f972553e2ca106e0ace5e0a3742fac7f4f4cc28493c57126bc8f",
+    "experiments/QS_dft_without_mb/experiment.json": "66b121522f94a35b89a6f91279d26aaff9a2568e9f7850ec50943b1fca640809",
+    "experiments/QS_uma/all/feature_manifest.json": "8b2da82d21f201699d5d739f6bab9a7efdd32dc299abf3826f0c103b1177ef0e",
+    "experiments/QS_uma/all/features.npz": "f817f772c3266a26841a1037c8af9abd1100bdc9ae5aeaf18e561e4439005145",
+    "experiments/QS_uma/all/labels.json": "521c62d88ff6cd749490bc0c958a63d4b9abf9b2698aec82e083e826dba1865e",
+    "experiments/QS_uma/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/QS_uma/all/splits.json": "a7e1a1bd7a36f972553e2ca106e0ace5e0a3742fac7f4f4cc28493c57126bc8f",
+    "experiments/QS_uma/experiment.json": "2d2978f58ae7debacd2af750e6c389e2b9c05c49616fcdf321575040ea495b01",
+    "experiments/QS_uma_aug/all/augmentations/dft/feature_manifest.json": "e84cc80812479faddcfe2d7409c3f3e349ba15fa1fa3f36d6db49a40e848f1e9",
+    "experiments/QS_uma_aug/all/augmentations/dft/features.npz": "fd8279bd26f91f1e243e49f32ec6235f1dcc773495349790cc79d1128ac2dc2a",
+    "experiments/QS_uma_aug/all/augmentations/dft/fold_membership.npz": "1b73ec2b181d255d3d47457b42bc1ead1cf3c9e9041974ef90526775a796d67f",
+    "experiments/QS_uma_aug/all/augmentations/dft/samples.csv": "ff3a28a777b22b952623f4859d5fcdf839106ae661dc7ccb77c71cce039e98b8",
+    "experiments/QS_uma_aug/all/augmentations/xrd/feature_manifest.json": "aff4aab492dd7f57af41119b50b6fc22f1a268b9e3492781990156f26a3df436",
+    "experiments/QS_uma_aug/all/augmentations/xrd/features.npz": "2c871ecc555917061ca979fa109ab81004e3c5824afb8dc17840349b5e9c24e4",
+    "experiments/QS_uma_aug/all/augmentations/xrd/fold_membership.npz": "a0a9940b7ae35f9c161efc69c258cb1a535d77c9d30276a16c2af5ff5724f947",
+    "experiments/QS_uma_aug/all/augmentations/xrd/samples.csv": "f64d30c46e2dd5d7bb6dd7dba69c1afa927176bc0159e324cf63589a223e88ce",
+    "experiments/QS_uma_aug/all/feature_manifest.json": "820069282d7849ba7be24b35ce297b3b1cc396be223451d9e9bd961a497c5f4e",
+    "experiments/QS_uma_aug/all/features.npz": "f215351d106be8b9e8c1304fbf5933aab71e8fc38b9e9e56c37d586ba37e70ac",
+    "experiments/QS_uma_aug/all/labels.json": "521c62d88ff6cd749490bc0c958a63d4b9abf9b2698aec82e083e826dba1865e",
+    "experiments/QS_uma_aug/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/QS_uma_aug/all/splits.json": "a7e1a1bd7a36f972553e2ca106e0ace5e0a3742fac7f4f4cc28493c57126bc8f",
+    "experiments/QS_uma_aug/experiment.json": "867513cb2561413820fed9f47bf2283c5698116d598111f27cdcfd42fc202021",
+    "experiments/SPFE_dft_with_mb/all/feature_manifest.json": "85e84f0ae2c47b84c6918d46d698d34b46e76b588bb279b99f36a514269f399f",
+    "experiments/SPFE_dft_with_mb/all/features.npz": "1f4c2269c63c97d66fd5e1011b3c932ad64ae2efd501232ff3a8f21825caf247",
+    "experiments/SPFE_dft_with_mb/all/labels.json": "adaa22726207472285bcf4efe054175636cdff8fdc57813656aa5937219ccd9a",
+    "experiments/SPFE_dft_with_mb/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/SPFE_dft_with_mb/all/splits.json": "d1a447bc00f36bc81ec64782d5bed6d07d4ebd7f2ee19026df1197696f845b56",
+    "experiments/SPFE_dft_with_mb/experiment.json": "230be23e96b4f959ae2f11ea96fe48b2dae3b66a3590ce687ed783f8ac1d8025",
+    "experiments/SPFE_dft_without_mb/all/feature_manifest.json": "3142e081bada0df6a835db625aa55581d2a4c732d58752cff6a2fcf3dd5a4a6f",
+    "experiments/SPFE_dft_without_mb/all/features.npz": "b9737efa85d261215b9b7ff0b03127a0ce8a340b2fa2b1d8c35b629e2c2764d6",
+    "experiments/SPFE_dft_without_mb/all/labels.json": "adaa22726207472285bcf4efe054175636cdff8fdc57813656aa5937219ccd9a",
+    "experiments/SPFE_dft_without_mb/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/SPFE_dft_without_mb/all/splits.json": "d1a447bc00f36bc81ec64782d5bed6d07d4ebd7f2ee19026df1197696f845b56",
+    "experiments/SPFE_dft_without_mb/experiment.json": "ad78e1f19fcad97e077b1bca9ebd23b8186093a0fde1dd80366c1192cb530ca7",
+    "experiments/SPFE_uma/all/feature_manifest.json": "c7c16ca541c8cec33ece957626c480c76a3997f7b1444e48366a1dfec2dd40cd",
+    "experiments/SPFE_uma/all/features.npz": "edf73f46d9740539f68b65a9bcb731d862a7188821cff5e4410d36a7366b29f4",
+    "experiments/SPFE_uma/all/labels.json": "adaa22726207472285bcf4efe054175636cdff8fdc57813656aa5937219ccd9a",
+    "experiments/SPFE_uma/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/SPFE_uma/all/splits.json": "d1a447bc00f36bc81ec64782d5bed6d07d4ebd7f2ee19026df1197696f845b56",
+    "experiments/SPFE_uma/experiment.json": "5d064e750affc3e2353db65fa8538a31b6f7d494cf077f0b637770e4d02dff85",
+    "experiments/SPFE_uma_aug/all/augmentations/dft/feature_manifest.json": "537044114cfeea31f76caab31ffd1f30553a5cd55006868832560f0c099d53f2",
+    "experiments/SPFE_uma_aug/all/augmentations/dft/features.npz": "329f37660c679bd0e53a9f9b8ffd567a0f0c6735aec2630f4c1110b2a36c2ff3",
+    "experiments/SPFE_uma_aug/all/augmentations/dft/fold_membership.npz": "12fed7c31b6dfc60a4ffca144e5071be42e5ec19b8255280cec6e83e549a34ea",
+    "experiments/SPFE_uma_aug/all/augmentations/dft/samples.csv": "ff3a28a777b22b952623f4859d5fcdf839106ae661dc7ccb77c71cce039e98b8",
+    "experiments/SPFE_uma_aug/all/augmentations/xrd/feature_manifest.json": "debe0868a6991bbbe2eb6151dab740d4740cb4615a0212d2a869320033bc6976",
+    "experiments/SPFE_uma_aug/all/augmentations/xrd/features.npz": "c8fa34733e7c33431b795ce3c84e758592ceb2b72203a45ac7b520a33b3cd6f4",
+    "experiments/SPFE_uma_aug/all/augmentations/xrd/fold_membership.npz": "c7b32afe56843b9c2d87505778b848837c9961462a7602892f3d8fcd4846fc4f",
+    "experiments/SPFE_uma_aug/all/augmentations/xrd/samples.csv": "f64d30c46e2dd5d7bb6dd7dba69c1afa927176bc0159e324cf63589a223e88ce",
+    "experiments/SPFE_uma_aug/all/feature_manifest.json": "109f0aca53ebcfad62a5f2c13e77099387f27bdef7ec6ce0f6a8ac5b2e90dee0",
+    "experiments/SPFE_uma_aug/all/features.npz": "5bf6db2496ca927d3d3505ec517fdf1757bdf6cbfc20b0fe00b203868d727f76",
+    "experiments/SPFE_uma_aug/all/labels.json": "adaa22726207472285bcf4efe054175636cdff8fdc57813656aa5937219ccd9a",
+    "experiments/SPFE_uma_aug/all/samples.csv": "696801931117d16546163b38308841b006afe20c093600b87968dd93b60c92dc",
+    "experiments/SPFE_uma_aug/all/splits.json": "d1a447bc00f36bc81ec64782d5bed6d07d4ebd7f2ee19026df1197696f845b56",
+    "experiments/SPFE_uma_aug/experiment.json": "2b7dc692d2cfac19685b9da8d874de0c4952540ae46e33e20c3d69ed48830918",
+    "experiments/SP_dft_with_mb/even/feature_manifest.json": "1773a319c42800486aca33c1de7e70a8b6c4b2b38ebefc9b23cb04d08164c93a",
+    "experiments/SP_dft_with_mb/even/features.npz": "aee895e0062a2c15dfb37145100b3b228f173b8a689acdd488ed5b5c431afe4a",
+    "experiments/SP_dft_with_mb/even/labels.json": "6d8c13921db8aff45812e36e9fd8df4b9a6946e6be7ac71578f80baf88adb7c6",
+    "experiments/SP_dft_with_mb/even/samples.csv": "39cdeb5b9a98dd77d0c30da619b708375f3549dda91972a4c1807ee70a575989",
+    "experiments/SP_dft_with_mb/even/splits.json": "639521569c88f0a075e4af2302627c573af077da98f9bf6e9fdf0a19aeb1543f",
+    "experiments/SP_dft_with_mb/experiment.json": "0e61d82f977fab7573d640c4b53cf4a400340e341032b314f92f5e5799371cf3",
+    "experiments/SP_dft_with_mb/odd/feature_manifest.json": "b628424c782752a2af1f5f38cacc3699cb0ea4210ceb908a79475198be8dd86b",
+    "experiments/SP_dft_with_mb/odd/features.npz": "9e0d49e5b556e051bc4b3a23c274288bf0326c5fd2f87a27aaf998e490b35701",
+    "experiments/SP_dft_with_mb/odd/labels.json": "4575c459d9444cd259e93a93fc6e8435235b60ec44da07d784fe3c1ff909cf14",
+    "experiments/SP_dft_with_mb/odd/samples.csv": "aedc881a39672b7df2cbac62cd863a4eeb4bebb995c783790932e9d8ad18591d",
+    "experiments/SP_dft_with_mb/odd/splits.json": "747f640d474376bfd2ab340b44c1050631a6036fe3ad85f9f9a4a53537b826d6",
+    "experiments/SP_dft_without_mb/even/feature_manifest.json": "1773a319c42800486aca33c1de7e70a8b6c4b2b38ebefc9b23cb04d08164c93a",
+    "experiments/SP_dft_without_mb/even/features.npz": "aee895e0062a2c15dfb37145100b3b228f173b8a689acdd488ed5b5c431afe4a",
+    "experiments/SP_dft_without_mb/even/labels.json": "6d8c13921db8aff45812e36e9fd8df4b9a6946e6be7ac71578f80baf88adb7c6",
+    "experiments/SP_dft_without_mb/even/samples.csv": "39cdeb5b9a98dd77d0c30da619b708375f3549dda91972a4c1807ee70a575989",
+    "experiments/SP_dft_without_mb/even/splits.json": "639521569c88f0a075e4af2302627c573af077da98f9bf6e9fdf0a19aeb1543f",
+    "experiments/SP_dft_without_mb/experiment.json": "cec0470520006f4197aa08557d907325087b46dec07c0c218b9c2dd15733a520",
+    "experiments/SP_dft_without_mb/odd/feature_manifest.json": "b628424c782752a2af1f5f38cacc3699cb0ea4210ceb908a79475198be8dd86b",
+    "experiments/SP_dft_without_mb/odd/features.npz": "9e0d49e5b556e051bc4b3a23c274288bf0326c5fd2f87a27aaf998e490b35701",
+    "experiments/SP_dft_without_mb/odd/labels.json": "4575c459d9444cd259e93a93fc6e8435235b60ec44da07d784fe3c1ff909cf14",
+    "experiments/SP_dft_without_mb/odd/samples.csv": "aedc881a39672b7df2cbac62cd863a4eeb4bebb995c783790932e9d8ad18591d",
+    "experiments/SP_dft_without_mb/odd/splits.json": "747f640d474376bfd2ab340b44c1050631a6036fe3ad85f9f9a4a53537b826d6",
+    "experiments/SP_uma/even/feature_manifest.json": "b9bfeaa6b009cd370a5abb0c0b8e11947b59625cdf018525e53bab462d713236",
+    "experiments/SP_uma/even/features.npz": "65aaed7638ef460280c2c80b563fcd78807427f1d7ab1546bf0c291557b33171",
+    "experiments/SP_uma/even/labels.json": "6d8c13921db8aff45812e36e9fd8df4b9a6946e6be7ac71578f80baf88adb7c6",
+    "experiments/SP_uma/even/samples.csv": "39cdeb5b9a98dd77d0c30da619b708375f3549dda91972a4c1807ee70a575989",
+    "experiments/SP_uma/even/splits.json": "639521569c88f0a075e4af2302627c573af077da98f9bf6e9fdf0a19aeb1543f",
+    "experiments/SP_uma/experiment.json": "a9f9d08e04449aa89f03a2072426b576544bee6aafc5555be18dfab41702879d",
+    "experiments/SP_uma/odd/feature_manifest.json": "41b7311e5a3ec14ecc4587990b049981e815c83777ca82b7f9840a2e3cbb7ecc",
+    "experiments/SP_uma/odd/features.npz": "a958014e1dc9e50c50f84703311ddffb99fd49991500ee4e6c0b104436495785",
+    "experiments/SP_uma/odd/labels.json": "4575c459d9444cd259e93a93fc6e8435235b60ec44da07d784fe3c1ff909cf14",
+    "experiments/SP_uma/odd/samples.csv": "aedc881a39672b7df2cbac62cd863a4eeb4bebb995c783790932e9d8ad18591d",
+    "experiments/SP_uma/odd/splits.json": "747f640d474376bfd2ab340b44c1050631a6036fe3ad85f9f9a4a53537b826d6",
+    "experiments/SP_uma_aug/even/augmentations/dft/feature_manifest.json": "83d12a1a9a2d10c2fd6c9d7be99e07fe187bde20660be9bb8fb9fbb989fa74ec",
+    "experiments/SP_uma_aug/even/augmentations/dft/features.npz": "a4c398b414c0901549652f297384f0503517224b6c242776d4add253c56add86",
+    "experiments/SP_uma_aug/even/augmentations/dft/fold_membership.npz": "1f9b531b8cbe09be1393ebfa48c08000b57a2358798a3130576570e21730fd9a",
+    "experiments/SP_uma_aug/even/augmentations/dft/samples.csv": "40e5ebf7c12766b59c490a96f8e56a6493cb5b4910cdccaf917d602403164ac1",
+    "experiments/SP_uma_aug/even/augmentations/xrd/feature_manifest.json": "5abf74f991459dbaa7b0f39722606f79debbe593ad1494df50a05d6280a1eeaa",
+    "experiments/SP_uma_aug/even/augmentations/xrd/features.npz": "97f6f14a94d8f2b76c58200bbe4764dbd72ea65f5aa7eb717a117d8e7dfa5fc6",
+    "experiments/SP_uma_aug/even/augmentations/xrd/fold_membership.npz": "434907d26022f74b10ab3f72afd83d5a78dd1d730fd16b8c37fe9500dd46acc8",
+    "experiments/SP_uma_aug/even/augmentations/xrd/samples.csv": "2255a7acecbeff2fd12d5af82071c50ef5a2906f6bb63fe8031242ea20101fdc",
+    "experiments/SP_uma_aug/even/feature_manifest.json": "407a3910b4f98e0ab8796d5e1a576c129519926cdd8bb96da5b23438805dbf90",
+    "experiments/SP_uma_aug/even/features.npz": "fb74f3099f3c2e5672b8117ea3085e8fa4cd63ebef5fa952ea2ed7e00628fa79",
+    "experiments/SP_uma_aug/even/labels.json": "6d8c13921db8aff45812e36e9fd8df4b9a6946e6be7ac71578f80baf88adb7c6",
+    "experiments/SP_uma_aug/even/samples.csv": "39cdeb5b9a98dd77d0c30da619b708375f3549dda91972a4c1807ee70a575989",
+    "experiments/SP_uma_aug/even/splits.json": "639521569c88f0a075e4af2302627c573af077da98f9bf6e9fdf0a19aeb1543f",
+    "experiments/SP_uma_aug/experiment.json": "22184958910793b0d59e8a1700c05afd155bafff2186da31fa8033eae9fbb6ee",
+    "experiments/SP_uma_aug/odd/augmentations/dft/feature_manifest.json": "8f0672fafcc68e66f6a69bf24403e29c2ab18656b4075707ed2b95cf6ed2864d",
+    "experiments/SP_uma_aug/odd/augmentations/dft/features.npz": "78606136fa766cfd80966b1706db7cf82a8741deee534010c9e74be24eee4836",
+    "experiments/SP_uma_aug/odd/augmentations/dft/fold_membership.npz": "eee4cd693b8b7744be11c7742cd5eef3289cbd077a0cbf0aa43040949ebf8504",
+    "experiments/SP_uma_aug/odd/augmentations/dft/samples.csv": "289280b9ca7e17ff6ea96256921b5f46dee957e0aa0f74d48712ad7c0445cc01",
+    "experiments/SP_uma_aug/odd/augmentations/xrd/feature_manifest.json": "ef92e262ba50a424cf23892899b77c06cb8953a3933467af64c6d5620d22127c",
+    "experiments/SP_uma_aug/odd/augmentations/xrd/features.npz": "d6f1989ee9d432dae90d5b347342b3a364b4a58dc13f4af23bc75cb2a99b5b98",
+    "experiments/SP_uma_aug/odd/augmentations/xrd/fold_membership.npz": "e57921a24db1d177ffc4e7fdb4688a40fc04434efd13e60a48f9e523c3da633e",
+    "experiments/SP_uma_aug/odd/augmentations/xrd/samples.csv": "bdfbaf32f6d02953e3effa7e94ce900e75759be4611eac71f1bf0930995334e4",
+    "experiments/SP_uma_aug/odd/feature_manifest.json": "223aa8411d1010964e034a355146e4e17e2ef4ac5367449ebc24ec08ed1ddd3c",
+    "experiments/SP_uma_aug/odd/features.npz": "99a1652a7274c9aa54fa24da249d52327a0ac45217e08e348655fb822b7271c7",
+    "experiments/SP_uma_aug/odd/labels.json": "4575c459d9444cd259e93a93fc6e8435235b60ec44da07d784fe3c1ff909cf14",
+    "experiments/SP_uma_aug/odd/samples.csv": "aedc881a39672b7df2cbac62cd863a4eeb4bebb995c783790932e9d8ad18591d",
+    "experiments/SP_uma_aug/odd/splits.json": "747f640d474376bfd2ab340b44c1050631a6036fe3ad85f9f9a4a53537b826d6",
+    "external/features/SCXRD/IS/all/features.npz": "8c616119147fb1c6d938690d5718e340b0529b92d42925b05f4a3565c48e65cd",
+    "external/features/SCXRD/IS/all/metadata.json": "267ad019c4816149456a74e9d2a54b2c8ab1e2450068f4df35c78dba1d5a6960",
+    "external/features/SCXRD/OS/all/features.npz": "bebc1bc6f936964a3a4ffde1741d58223c272a69facfbc2c6e283c121c59c00e",
+    "external/features/SCXRD/OS/all/metadata.json": "672d6ed3ac513beb9b97b27a601f04dc372eea8d63ff269c602a78566b7c7c32",
+    "external/features/SCXRD/QS/all/features.npz": "f10cbeef5fc1709e3fd0bb1baaeace77d40ff51abcd7471a9f89f1de45f6d5aa",
+    "external/features/SCXRD/QS/all/metadata.json": "79aa54e7400f683399c1e9714f6980964460dfea008455add1d5d2bcac3784e0",
+    "external/features/SCXRD/SP/even/features.npz": "1e8435c782d86d93a5b5c3e650620b65c77406de3148ceb12ffb67012e2a44a0",
+    "external/features/SCXRD/SP/even/metadata.json": "2b20b8a93bdc57b2093be882bbea4956d2df5b827627289936c90eeee857e284",
+    "external/features/SCXRD/SP/odd/features.npz": "ef11061ed0ee7d106fb938419f369651c2abcd401c515526698b59de71b1440a",
+    "external/features/SCXRD/SP/odd/metadata.json": "2242af271efde84c85413373cd8fad2a1b1482a6184ba5ed771e6a154fee80f2",
+    "external/features/SCXRD/SPFE/all/features.npz": "e1771e77383a59a112350b8e624fe5252842a9934c2d8d32550f3cbc9b3211c2",
+    "external/features/SCXRD/SPFE/all/metadata.json": "c5c0e5ece549fef995249804a90ace0273b9b49e55e4d355d73a2b499af63473",
+    "external/features/UMA/IS/all/features.npz": "c9043f135b9e82422c3eb632e7e1f9b0b28a1054cf3a90bf61b5514f1b447bb9",
+    "external/features/UMA/IS/all/metadata.json": "7ac287c3075620430832b33dbc5a71ba0a94f912f417101b9cedd26f5c3df11c",
+    "external/features/UMA/OS/all/features.npz": "198ab44beb6c2a156ef8e7387e12ca1b60a562b378a70c7c65dce1df514a365f",
+    "external/features/UMA/OS/all/metadata.json": "7b799a241e5b990a3d750582c3dfc445d937f3be7a5710ec21c660011cd04cc0",
+    "external/features/UMA/QS/all/features.npz": "3415447439c11fc245ea019c0b5957eb2f7ac9ce4eff301b45bde49b1a186437",
+    "external/features/UMA/QS/all/metadata.json": "50d9af3c2ebb99fda7b49b542795eeee807b41011d4889fb871f46edf6563613",
+    "external/features/UMA/SP/even/features.npz": "e407dfc68c868af60a76db4e4cbca87983bd84a38c26db986a8e22c62b52f90d",
+    "external/features/UMA/SP/even/metadata.json": "2881ce26f3013d2c283671ee64b0b7ec37d5848ad8a9555df1609a1c2c45882d",
+    "external/features/UMA/SP/odd/features.npz": "c1c990733632708a171f4b4409cd6ce6f0575cddc47fd3a7a2fafcbc1697a4fc",
+    "external/features/UMA/SP/odd/metadata.json": "f067e7b6a122966f0735db913d1853ca87d4d3d0d9d896f57a6fa56d9f5ccd3b",
+    "external/features/UMA/SPFE/all/features.npz": "f5669afff33db216cb91fce25c0fbddc4f10fa5dc9003fd61e6dc1d2f30a468b",
+    "external/features/UMA/SPFE/all/metadata.json": "24524d392ef9a702b8728f4137746d2bb5bd86a6c1cf10b039327f1bb75855b8",
+    "external/historical_cases.csv": "7e43523f0805559e1f2678e1ff4c1cdfdddeccfc97181b8f2f416da955f28543",
+    "external/historical_cases.json": "873e44994a6797a0c5ab894cd652d0056f5555e1fde4c3990f0bc9a1df0fb5ff",
+    "external/metadata.json": "b65fd922bce71452f0e5fb1673eb5852611b88fc553dfcd6fa59ee8d0082341b",
+    "figure6_inputs/IS/UMA.npz": "608623275f054da705a618851639d9f3767f0a4faa35152cb84ffd4032ab5faf",
+    "figure6_inputs/OS/UMA.npz": "dc313ec7d724e6d830c727769037bf559a18b4ceac9838a257e00e0a2334c65a",
+    "figure6_inputs/QS/UMA.npz": "945c79fac776eede014b23010c363ad08cc6805b673c0e6da1964130f06a5b55",
+    "figure6_inputs/SP/UMA_even.npz": "3595290f6e6586ec7078481a72af29ca458572b070479c45f936a99a00cd72ec",
+    "figure6_inputs/SP/UMA_odd.npz": "006bb1e7c6e37f98b80ba63c5f90c0da6c1f8b1c2cb9859ad6e3c0989b14e43a",
+    "figure6_inputs/SPFE/UMA.npz": "d0974516beb9f120de0e087a5ad0bfc6cde8765ee190335bc8f941286c6da967",
+    "figure6_inputs/index.json": "3cc9367b80447e5d10c7f5bc1027e9afdc96bda0bede58b410c1624fd4ebae23",
+    "historical_shap/IS_dft_with_mb/all/shap_matrix.npz": "962f965afdc4027f9ff03035c3e3e1c377dcb0e21ccd71db20b5aea796676cd2",
+    "historical_shap/IS_dft_without_mb/all/shap_matrix.npz": "99794aae5bf6b2b7a68a94efe9cf6f7d46ecaec8f87495078a494735f6aaf3f7",
+    "historical_shap/IS_uma_aug/all/shap_matrix.npz": "608623275f054da705a618851639d9f3767f0a4faa35152cb84ffd4032ab5faf",
+    "historical_shap/OS_dft_with_mb/all/shap_matrix.npz": "95f46712c59775b39359297e9a71ec45b93883fd69c7d6ba8f9ba69364c881eb",
+    "historical_shap/OS_dft_without_mb/all/shap_matrix.npz": "23a6443181c4171c62bfe0c0681a4070d10280626b761ea2a963c48dd6202b1e",
+    "historical_shap/OS_uma/all/shap_matrix.npz": "dc313ec7d724e6d830c727769037bf559a18b4ceac9838a257e00e0a2334c65a",
+    "historical_shap/QS_dft_with_mb/all/shap_matrix.npz": "d969bce8c3a020558e5c1b951ba4a74081efe624a61a37dd2ee7cce7746006ae",
+    "historical_shap/QS_dft_without_mb/all/shap_matrix.npz": "6fe7686bc97816ced6c734442593950d054ab256eda376c068fcf2e743521e4c",
+    "historical_shap/QS_uma_aug/all/shap_matrix.npz": "945c79fac776eede014b23010c363ad08cc6805b673c0e6da1964130f06a5b55",
+    "historical_shap/SPFE_dft_with_mb/all/shap_matrix.npz": "52985e26fe40041cd3c9659546458099ff4e833d0d51216af4bc6545ed9ab2d3",
+    "historical_shap/SPFE_dft_without_mb/all/shap_matrix.npz": "bf9a768904e9c8c2051858b33925295e30a88c7fd0f6940cf200701c36e45936",
+    "historical_shap/SPFE_uma/all/shap_matrix.npz": "d0974516beb9f120de0e087a5ad0bfc6cde8765ee190335bc8f941286c6da967",
+    "historical_shap/SP_dft_without_mb/even/shap_matrix.npz": "2db2590e105ebc50a12f48fb95b2c8ac4541e813982be9ba0d302c9e1584c7d6",
+    "historical_shap/SP_dft_without_mb/odd/shap_matrix.npz": "9556dd841849c1eebb2bb685e458abfd0704ae91b174609a8c03d6e4fd32b0d8",
+    "historical_shap/SP_uma/even/shap_matrix.npz": "3595290f6e6586ec7078481a72af29ca458572b070479c45f936a99a00cd72ec",
+    "historical_shap/SP_uma/odd/shap_matrix.npz": "006bb1e7c6e37f98b80ba63c5f90c0da6c1f8b1c2cb9859ad6e3c0989b14e43a",
+    "historical_shap/index.json": "ad6e0806be6a583ed6b1a7aa319cfdc52d698d5e0bfbeedea7c33ebafe0f3a34"
+  },
+  "source_worktree_dirty": true,
+  "feature_generation_code_sha256": "a035252fdcc14825b69809029e69c7b47f8b9c0b51383f8068151c8b92cd0556",
+  "external_case_count": 31,
+  "scxrd_overlap_count": 16,
+  "historical_shap_bound": 16,
+  "configuration_revision": "author_confirmed_shared_SP_021+fixed_input_contracts"
+}

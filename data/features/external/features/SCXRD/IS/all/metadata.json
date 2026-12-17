@@ -1,0 +1,148 @@
+{
+  "feature_names": [
+    "cshm_linear",
+    "cshm_bent",
+    "cshm_trigonal_planar",
+    "cshm_t_shape",
+    "cshm_trigonal_pyramidal",
+    "cshm_tetrahedral",
+    "cshm_square_planar",
+    "cshm_seesaw",
+    "cshm_trigonal_bipyramidal",
+    "cshm_square_pyramidal",
+    "cshm_pentagonal_planar",
+    "cshm_octahedral",
+    "cshm_pentagonal_pyramidal",
+    "cshm_trigonal_prismatic",
+    "cshm_pentagonal_bipyramidal",
+    "cshm_square_antiprismatic",
+    "cshm_tricapped_trigonal_prismatic",
+    "rmsd_linear",
+    "rmsd_bent",
+    "rmsd_trigonal_planar",
+    "rmsd_t_shape",
+    "rmsd_trigonal_pyramidal",
+    "rmsd_tetrahedral",
+    "rmsd_square_planar",
+    "rmsd_seesaw",
+    "rmsd_trigonal_bipyramidal",
+    "rmsd_square_pyramidal",
+    "rmsd_pentagonal_planar",
+    "rmsd_octahedral",
+    "rmsd_pentagonal_pyramidal",
+    "rmsd_trigonal_prismatic",
+    "rmsd_pentagonal_bipyramidal",
+    "rmsd_square_antiprismatic",
+    "rmsd_tricapped_trigonal_prismatic",
+    "sigma_cn",
+    "pi_cn",
+    "total_cn",
+    "coord_n",
+    "coord_c",
+    "coord_o",
+    "coord_p",
+    "coord_s",
+    "coord_h",
+    "coord_si",
+    "coord_te",
+    "coord_se",
+    "coord_as",
+    "coord_b",
+    "coord_metal",
+    "coord_halogen",
+    "coord_bond_min_distance",
+    "coord_bond_count",
+    "coord_bond_deviation_pct_min",
+    "coord_bond_deviation_pct_max",
+    "coord_bond_deviation_pct_mean",
+    "coord_bond_deviation_pct_std",
+    "coordination_atom_sphericity",
+    "en_pauling_mean",
+    "en_pauling_max",
+    "en_pauling_sum",
+    "en_pauling_missing",
+    "en_allen_min",
+    "en_allen_sum",
+    "en_allen_count",
+    "en_ghosh_std",
+    "en_ghosh_sum",
+    "en_ghosh_count",
+    "en_gunnarsson_lundqvist_mean",
+    "en_gunnarsson_lundqvist_std",
+    "en_gunnarsson_lundqvist_sum",
+    "en_gunnarsson_lundqvist_count",
+    "en_gunnarsson_lundqvist_missing",
+    "en_miedema_min",
+    "en_miedema_max",
+    "en_robles_bartolotti_mean",
+    "en_robles_bartolotti_min",
+    "en_robles_bartolotti_sum",
+    "spin_oxidation_SP",
+    "spin_oxidation_SPFE",
+    "spin_oxidation_OS",
+    "soapv2_0",
+    "soapv2_1",
+    "soapv2_2",
+    "soapv2_3",
+    "soapv2_4",
+    "soapv2_5"
+  ],
+  "model_experiment": "IS_uma_aug",
+  "subset": "all",
+  "source": "SCXRD",
+  "label_mapping": null,
+  "array_checksums": {
+    "X": {
+      "shape": [
+        16,
+        86
+      ],
+      "dtype": "<f8",
+      "sha256": "1eb042fd95ed10fec15f5beaf6f2ed0171a799351fbdbf4a47d628454fd32c4d"
+    },
+    "y_observed": {
+      "shape": [
+        16
+      ],
+      "dtype": "<f8",
+      "sha256": "d92d3c39487c685684e6f75e2dba9386ca99ab12436c80a68f4cbf0e34518522"
+    },
+    "y_encoded": {
+      "shape": [
+        16
+      ],
+      "dtype": "<f8",
+      "sha256": "d92d3c39487c685684e6f75e2dba9386ca99ab12436c80a68f4cbf0e34518522"
+    },
+    "paper_id": {
+      "shape": [
+        16
+      ],
+      "dtype": "<U3",
+      "sha256": "06f662ceff545489e13102fd0066def57532da14125437fa810f2a8a42094d4b"
+    },
+    "compound_id": {
+      "shape": [
+        16
+      ],
+      "dtype": "<U2",
+      "sha256": "b2419f595a96d3cb7fb30fd857a346bdd65a801addc184758158a986af8d9079"
+    },
+    "fe_idx": {
+      "shape": [
+        16
+      ],
+      "dtype": "<i8",
+      "sha256": "07a38f724172bb1bcf8af24242a5e3586397e600375f6e2e35acf58cb8b7e0ef"
+    },
+    "reference_fold_predictions": {
+      "shape": [
+        16,
+        5
+      ],
+      "dtype": "<f8",
+      "sha256": "c864b5fa5000ff0edf4ba1cd395372822a40492212ae8e577b02afa52e66170f"
+    }
+  },
+  "reference_scope": "current persisted models and reconstructed descriptors; not asserted identical to manuscript predictions"
+}

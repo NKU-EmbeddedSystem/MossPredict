@@ -1,0 +1,31 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "slope": 1.0,
+      "intercept": 0.0
+    },
+    {
+      "fold": 1,
+      "slope": 1.0,
+      "intercept": 0.0
+    },
+    {
+      "fold": 2,
+      "slope": 1.0,
+      "intercept": 0.0
+    },
+    {
+      "fold": 3,
+      "slope": 1.0,
+      "intercept": 0.0
+    },
+    {
+      "fold": 4,
+      "slope": 1.0,
+      "intercept": 0.0
+    }
+  ],
+  "policy": "saved per-fold affine coefficients; do not substitute a new OLS fit",
+  "fit_procedure_status": "direct prediction (slope 1, intercept 0)"
+}
